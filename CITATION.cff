@@ -5,10 +5,10 @@ type: software
 authors:
   - family-names: S
     given-names: Ashvitta
-    affiliation: "Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu, India"
+    affiliation: "Department of Computer Science and Business Systems, Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu 638401, India"
   - family-names: A
     given-names: Madhumitha
-    affiliation: "Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu, India"
+    affiliation: "Department of Computer Science and Business Systems, Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu 638401, India"
 repository-code: "https://github.com/AshvittaS/casualfault"
 version: 0.2.0
 date-released: 2026-12-04
