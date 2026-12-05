@@ -3,11 +3,11 @@ message: "If you use CausalFault or CausalFault-Bench, please cite it as below."
 title: "CausalFault: Compounding and Inversion of Component Defects in LLM Applications Under Configuration Shifts"
 type: software
 authors:
-  - family-names: S
-    given-names: Ashvitta
-    affiliation: "Department of Computer Science and Business Systems, Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu 638401, India"
   - family-names: A
     given-names: Madhumitha
+    affiliation: "Department of Computer Science and Business Systems, Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu 638401, India"
+  - family-names: S
+    given-names: Ashvitta
     affiliation: "Department of Computer Science and Business Systems, Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu 638401, India"
 repository-code: "https://github.com/AshvittaS/casualfault"
 version: 0.2.0
