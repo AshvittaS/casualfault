@@ -1,0 +1,358 @@
+{
+  "C1": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.9166666666666666,
+      "lcb": 0.861046390274472,
+      "verifications": 47,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 0.9729166666666667,
+      "lcb": 0.9566390351196277,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.9833333333333333,
+      "lcb": 0.9642387288176116,
+      "verifications": 5,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.9166666666666666,
+      "lcb": 0.868708871349387,
+      "verifications": 7,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.9166666666666666,
+      "lcb": 0.8694970585853146,
+      "verifications": 5,
+      "success": true
+    },
+    "optimum_point_estimate": {
+      "cost": 4.0,
+      "repair": [
+        "context_truncation",
+        "memory_contamination",
+        "postprocessor_transform"
+      ]
+    }
+  },
+  "C2": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.9229166666666667,
+      "lcb": 0.8697732266079325,
+      "verifications": 47,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 0.9604166666666667,
+      "lcb": 0.9410700106065217,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.9770833333333333,
+      "lcb": 0.9549238495648796,
+      "verifications": 5,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.9229166666666667,
+      "lcb": 0.8770944883872623,
+      "verifications": 8,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.9229166666666667,
+      "lcb": 0.8782697269236643,
+      "verifications": 5,
+      "success": true
+    },
+    "optimum_point_estimate": {
+      "cost": 4.0,
+      "repair": [
+        "context_truncation",
+        "memory_contamination",
+        "postprocessor_transform"
+      ]
+    }
+  },
+  "C4": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.91875,
+      "lcb": 0.8650358944483784,
+      "verifications": 60,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 0.91875,
+      "lcb": 0.8914612766860627,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.91875,
+      "lcb": 0.8773167564513358,
+      "verifications": 5,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.91875,
+      "lcb": 0.8773167564513358,
+      "verifications": 4,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.91875,
+      "lcb": 0.8782756619204273,
+      "verifications": 3,
+      "success": true
+    },
+    "optimum_point_estimate": {
+      "cost": 7.0,
+      "repair": [
+        "memory_contamination",
+        "postprocessor_transform",
+        "prompt_conflict",
+        "retrieval_degradation"
+      ]
+    }
+  },
+  "C3": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 4.0,
+      "mean": 0.8708333333333333,
+      "lcb": 0.801420388875469,
+      "verifications": 27,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 5,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 4.0,
+      "mean": 0.8708333333333333,
+      "lcb": 0.8093664336252111,
+      "verifications": 3,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "context_truncation",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 4.0,
+      "mean": 0.8708333333333333,
+      "lcb": 0.8090173297766086,
+      "verifications": 2,
+      "success": true
+    },
+    "optimum_point_estimate": {
+      "cost": 4.0,
+      "repair": [
+        "context_truncation",
+        "memory_contamination",
+        "postprocessor_transform"
+      ]
+    }
+  }
+}

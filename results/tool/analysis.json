@@ -1,0 +1,2557 @@
+{
+  "pairs": [
+    {
+      "config": "T1",
+      "pair": [
+        "tool_corruption",
+        "calculator_failure"
+      ],
+      "I": 0.05,
+      "ci": [
+        0.011634282006596247,
+        0.08836571799340376
+      ],
+      "p_adj": 0.15356123688753637,
+      "verdict": "inconclusive",
+      "logit_consistent": false,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.0625,
+      "cell_means": [
+        0.7125,
+        0.475,
+        0.65,
+        0.4625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "tool_corruption",
+        "prompt_conflict"
+      ],
+      "I": 0.0125,
+      "ci": [
+        -0.004901683426617436,
+        0.029901683426617438
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.006249999999999978,
+      "cell_means": [
+        0.7125,
+        0.475,
+        0.70625,
+        0.48125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "tool_corruption",
+        "memory_contamination"
+      ],
+      "I": 0.0,
+      "ci": [
+        -0.024764964475623836,
+        0.024764964475623836
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.08750000000000002,
+      "cell_means": [
+        0.7125,
+        0.475,
+        0.625,
+        0.3875
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "tool_corruption",
+        "postprocessor_transform"
+      ],
+      "I": 0.00625,
+      "ci": [
+        -0.00609372632979672,
+        0.018593726329796723
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.25,
+      "cell_means": [
+        0.7125,
+        0.475,
+        0.4625,
+        0.23125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "tool_corruption",
+        "guardrail_false_positive"
+      ],
+      "I": 0.09375,
+      "ci": [
+        0.04809615573729321,
+        0.1394038442627068
+      ],
+      "p_adj": 0.00117181362468081,
+      "verdict": "interaction_supported",
+      "logit_consistent": false,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.1875,
+      "cell_means": [
+        0.7125,
+        0.475,
+        0.525,
+        0.38125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "calculator_failure",
+        "prompt_conflict"
+      ],
+      "I": 0.0125,
+      "ci": [
+        -0.012187452659593444,
+        0.037187452659593445
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.0625,
+      "main_j": -0.006249999999999978,
+      "cell_means": [
+        0.7125,
+        0.65,
+        0.70625,
+        0.65625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "calculator_failure",
+        "memory_contamination"
+      ],
+      "I": -0.0375,
+      "ci": [
+        -0.07999014093296872,
+        0.00499014093296872
+      ],
+      "p_adj": 0.9991005531321616,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.0625,
+      "main_j": -0.08750000000000002,
+      "cell_means": [
+        0.7125,
+        0.65,
+        0.625,
+        0.525
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "calculator_failure",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        -0.024764964475623836,
+        0.024764964475623836
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.0625,
+      "main_j": -0.25,
+      "cell_means": [
+        0.7125,
+        0.65,
+        0.4625,
+        0.4
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "calculator_failure",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0125,
+      "ci": [
+        -0.017767508182193036,
+        0.042767508182193034
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.0625,
+      "main_j": -0.1875,
+      "cell_means": [
+        0.7125,
+        0.65,
+        0.525,
+        0.475
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "prompt_conflict",
+        "memory_contamination"
+      ],
+      "I": -0.0125,
+      "ci": [
+        -0.037187452659593445,
+        0.012187452659593444
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.006249999999999978,
+      "main_j": -0.08750000000000002,
+      "cell_means": [
+        0.7125,
+        0.70625,
+        0.625,
+        0.60625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "prompt_conflict",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.006249999999999978,
+      "main_j": -0.25,
+      "cell_means": [
+        0.7125,
+        0.70625,
+        0.4625,
+        0.45625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "prompt_conflict",
+        "guardrail_false_positive"
+      ],
+      "I": 0.00625,
+      "ci": [
+        -0.006093726329796722,
+        0.018593726329796723
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.006249999999999978,
+      "main_j": -0.1875,
+      "cell_means": [
+        0.7125,
+        0.70625,
+        0.525,
+        0.525
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "memory_contamination",
+        "postprocessor_transform"
+      ],
+      "I": 0.00625,
+      "ci": [
+        -0.015174735994741497,
+        0.027674735994741496
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.08750000000000002,
+      "main_j": -0.25,
+      "cell_means": [
+        0.7125,
+        0.625,
+        0.4625,
+        0.38125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "memory_contamination",
+        "guardrail_false_positive"
+      ],
+      "I": 0.03125,
+      "ci": [
+        0.003997987868262491,
+        0.05850201213173751
+      ],
+      "p_adj": 0.3234369022191172,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.08750000000000002,
+      "main_j": -0.1875,
+      "cell_means": [
+        0.7125,
+        0.625,
+        0.525,
+        0.46875
+      ],
+      "n": 160
+    },
+    {
+      "config": "T1",
+      "pair": [
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.25,
+      "main_j": -0.1875,
+      "cell_means": [
+        0.7125,
+        0.4625,
+        0.525,
+        0.275
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "tool_corruption",
+        "calculator_failure"
+      ],
+      "I": 0.18125,
+      "ci": [
+        0.12091318669654304,
+        0.24158681330345694
+      ],
+      "p_adj": 2.701478405636996e-07,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": -0.38125,
+      "main_j": -0.23750000000000004,
+      "cell_means": [
+        0.9,
+        0.51875,
+        0.6625,
+        0.4625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "tool_corruption",
+        "prompt_conflict"
+      ],
+      "I": -0.01875,
+      "ci": [
+        -0.03999507046648435,
+        0.002495070466484353
+      ],
+      "p_adj": 0.7493254148491202,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.38125,
+      "main_j": 0.018749999999999933,
+      "cell_means": [
+        0.9,
+        0.51875,
+        0.91875,
+        0.51875
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "tool_corruption",
+        "memory_contamination"
+      ],
+      "I": 0.0375,
+      "ci": [
+        -0.008457195402276227,
+        0.08345719540227622
+      ],
+      "p_adj": 0.7633009253714392,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.38125,
+      "main_j": -0.13124999999999998,
+      "cell_means": [
+        0.9,
+        0.51875,
+        0.76875,
+        0.425
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "tool_corruption",
+        "postprocessor_transform"
+      ],
+      "I": 0.125,
+      "ci": [
+        0.0732003604117728,
+        0.1767996395882272
+      ],
+      "p_adj": 5.476431541540574e-05,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": -0.38125,
+      "main_j": -0.4,
+      "cell_means": [
+        0.9,
+        0.51875,
+        0.5,
+        0.24375
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "tool_corruption",
+        "guardrail_false_positive"
+      ],
+      "I": 0.1125,
+      "ci": [
+        0.06300878143290065,
+        0.16199121856709936
+      ],
+      "p_adj": 0.00016382393413504677,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": -0.38125,
+      "main_j": -0.21250000000000002,
+      "cell_means": [
+        0.9,
+        0.51875,
+        0.6875,
+        0.41875
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "calculator_failure",
+        "prompt_conflict"
+      ],
+      "I": -0.0125,
+      "ci": [
+        -0.037187452659593445,
+        0.012187452659593444
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": -0.23750000000000004,
+      "main_j": 0.018749999999999933,
+      "cell_means": [
+        0.9,
+        0.6625,
+        0.91875,
+        0.66875
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "calculator_failure",
+        "memory_contamination"
+      ],
+      "I": 0.0,
+      "ci": [
+        -0.04289417671941883,
+        0.04289417671941883
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.13124999999999998,
+      "cell_means": [
+        0.9,
+        0.6625,
+        0.76875,
+        0.53125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "calculator_failure",
+        "postprocessor_transform"
+      ],
+      "I": 0.15,
+      "ci": [
+        0.09407283599231547,
+        0.20592716400768452
+      ],
+      "p_adj": 5.411318186974027e-06,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.4,
+      "cell_means": [
+        0.9,
+        0.6625,
+        0.5,
+        0.4125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "calculator_failure",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0375,
+      "ci": [
+        0.007743372531733746,
+        0.06725662746826624
+      ],
+      "p_adj": 0.13842236329842209,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.23750000000000004,
+      "main_j": -0.21250000000000002,
+      "cell_means": [
+        0.9,
+        0.6625,
+        0.6875,
+        0.4875
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "prompt_conflict",
+        "memory_contamination"
+      ],
+      "I": -0.00625,
+      "ci": [
+        -0.027674735994741496,
+        0.015174735994741497
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.018749999999999933,
+      "main_j": -0.13124999999999998,
+      "cell_means": [
+        0.9,
+        0.91875,
+        0.76875,
+        0.78125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "prompt_conflict",
+        "postprocessor_transform"
+      ],
+      "I": -0.01875,
+      "ci": [
+        -0.03999507046648435,
+        0.002495070466484353
+      ],
+      "p_adj": 0.7493254148491202,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.018749999999999933,
+      "main_j": -0.4,
+      "cell_means": [
+        0.9,
+        0.91875,
+        0.5,
+        0.5
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "prompt_conflict",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": 0.018749999999999933,
+      "main_j": -0.21250000000000002,
+      "cell_means": [
+        0.9,
+        0.91875,
+        0.6875,
+        0.70625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "memory_contamination",
+        "postprocessor_transform"
+      ],
+      "I": -0.0125,
+      "ci": [
+        -0.037187452659593445,
+        0.012187452659593444
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.13124999999999998,
+      "main_j": -0.4,
+      "cell_means": [
+        0.9,
+        0.76875,
+        0.5,
+        0.35625
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "memory_contamination",
+        "guardrail_false_positive"
+      ],
+      "I": 0.075,
+      "ci": [
+        0.03374570183963885,
+        0.11625429816036115
+      ],
+      "p_adj": 0.004832130036504781,
+      "verdict": "interaction_supported",
+      "logit_consistent": false,
+      "main_i": -0.13124999999999998,
+      "main_j": -0.21250000000000002,
+      "cell_means": [
+        0.9,
+        0.76875,
+        0.6875,
+        0.63125
+      ],
+      "n": 160
+    },
+    {
+      "config": "T2",
+      "pair": [
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.4,
+      "main_j": -0.21250000000000002,
+      "cell_means": [
+        0.9,
+        0.5,
+        0.6875,
+        0.2875
+      ],
+      "n": 160
+    }
+  ],
+  "mains": {
+    "T1": {
+      "tool_corruption": {
+        "effect": -0.2375,
+        "ci": [
+          -0.30415295925960717,
+          -0.17084704074039278
+        ],
+        "p": 5.527437763759859e-11
+      },
+      "calculator_failure": {
+        "effect": -0.0625,
+        "ci": [
+          -0.11411430933543544,
+          -0.01088569066456456
+        ],
+        "p": 0.01794644377904645
+      },
+      "prompt_conflict": {
+        "effect": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.006093726329796722
+        ],
+        "p": 0.31882994100268275
+      },
+      "memory_contamination": {
+        "effect": -0.0875,
+        "ci": [
+          -0.1350961098789883,
+          -0.03990389012101171
+        ],
+        "p": 0.0003805823135596509
+      },
+      "postprocessor_transform": {
+        "effect": -0.25,
+        "ci": [
+          -0.31782164839556637,
+          -0.18217835160443363
+        ],
+        "p": 1.4494676104589207e-11
+      },
+      "guardrail_false_positive": {
+        "effect": -0.1875,
+        "ci": [
+          -0.24863360771917614,
+          -0.12636639228082386
+        ],
+        "p": 9.638661586146646e-09
+      }
+    },
+    "T2": {
+      "tool_corruption": {
+        "effect": -0.38125,
+        "ci": [
+          -0.45732294636592175,
+          -0.3051770536340782
+        ],
+        "p": 2.6986028338787945e-18
+      },
+      "calculator_failure": {
+        "effect": -0.2375,
+        "ci": [
+          -0.30415295925960717,
+          -0.17084704074039278
+        ],
+        "p": 5.527437763759859e-11
+      },
+      "prompt_conflict": {
+        "effect": 0.01875,
+        "ci": [
+          -0.002495070466484353,
+          0.03999507046648435
+        ],
+        "p": 0.08325837942768002
+      },
+      "memory_contamination": {
+        "effect": -0.13125,
+        "ci": [
+          -0.19221879507421058,
+          -0.07028120492578942
+        ],
+        "p": 3.607376932109431e-05
+      },
+      "postprocessor_transform": {
+        "effect": -0.4,
+        "ci": [
+          -0.47673143598680756,
+          -0.3232685640131925
+        ],
+        "p": 2.283472512710357e-19
+      },
+      "guardrail_false_positive": {
+        "effect": -0.2125,
+        "ci": [
+          -0.276572615617356,
+          -0.14842738438264397
+        ],
+        "p": 7.573816714453272e-10
+      }
+    }
+  },
+  "shifts": [
+    {
+      "pair": [
+        "tool_corruption",
+        "calculator_failure"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.05,
+      "I_to": 0.18125,
+      "delta": 0.13125,
+      "se": 0.03331981840800064,
+      "ci": [
+        0.06544348483409872,
+        0.19705651516590128
+      ],
+      "p": 0.00012215240508809219,
+      "paired": true,
+      "p_adj": 0.0015879812661451984,
+      "verdict": "interaction_supported"
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "prompt_conflict"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0125,
+      "I_to": -0.01875,
+      "delta": -0.03125,
+      "se": 0.013798513615147879,
+      "ci": [
+        -0.05850201213173751,
+        -0.003997987868262491
+      ],
+      "p": 0.02487976170916286,
+      "paired": true,
+      "p_adj": 0.27367737880079146,
+      "verdict": "inconclusive"
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "memory_contamination"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0,
+      "I_to": 0.0375,
+      "delta": 0.0375,
+      "se": 0.019601974935797867,
+      "ci": [
+        -0.0012138262609637726,
+        0.07621382626096376
+      ],
+      "p": 0.0575360622079781,
+      "paired": true,
+      "p_adj": 0.575360622079781,
+      "verdict": "inconclusive"
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "postprocessor_transform"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.00625,
+      "I_to": 0.125,
+      "delta": 0.11875,
+      "se": 0.027143740084707622,
+      "ci": [
+        0.06514121613235772,
+        0.17235878386764225
+      ],
+      "p": 2.1904841609005342e-05,
+      "paired": true,
+      "p_adj": 0.0003066677825260748,
+      "verdict": "interaction_supported"
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "guardrail_false_positive"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.09375,
+      "I_to": 0.1125,
+      "delta": 0.01875,
+      "se": 0.010757018332057744,
+      "ci": [
+        -0.002495070466484353,
+        0.03999507046648435
+      ],
+      "p": 0.08325837942768002,
+      "paired": true,
+      "p_adj": 0.7493254148491202,
+      "verdict": "no_interaction"
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "prompt_conflict"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0125,
+      "I_to": -0.0125,
+      "delta": -0.025,
+      "se": 0.01762199169205821,
+      "ci": [
+        -0.05980336685323488,
+        0.00980336685323488
+      ],
+      "p": 0.1579489714666481,
+      "paired": true,
+      "p_adj": 0.9476938287998884,
+      "verdict": "inconclusive"
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "memory_contamination"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": -0.0375,
+      "I_to": 0.0,
+      "delta": 0.0375,
+      "se": 0.03057044139021308,
+      "ci": [
+        -0.022876505968300917,
+        0.09787650596830091
+      ],
+      "p": 0.2217581072055819,
+      "paired": true,
+      "p_adj": 0.9476938287998884,
+      "verdict": "inconclusive"
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "postprocessor_transform"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0,
+      "I_to": 0.15,
+      "delta": 0.15,
+      "se": 0.03096965445166196,
+      "ci": [
+        0.08883504974725023,
+        0.21116495025274976
+      ],
+      "p": 3.004180570607057e-06,
+      "paired": true,
+      "p_adj": 4.5062708559105855e-05,
+      "verdict": "interaction_supported"
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "guardrail_false_positive"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0125,
+      "I_to": 0.0375,
+      "delta": 0.025,
+      "se": 0.017621991692058206,
+      "ci": [
+        -0.009803366853234873,
+        0.059803366853234875
+      ],
+      "p": 0.15794897146664807,
+      "paired": true,
+      "p_adj": 0.9476938287998884,
+      "verdict": "inconclusive"
+    },
+    {
+      "pair": [
+        "prompt_conflict",
+        "memory_contamination"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": -0.0125,
+      "I_to": -0.00625,
+      "delta": 0.00625,
+      "se": 0.01658045706860259,
+      "ci": [
+        -0.02649633991644383,
+        0.03899633991644383
+      ],
+      "p": 0.7067135156000042,
+      "paired": true,
+      "p_adj": 1.0,
+      "verdict": "no_interaction"
+    },
+    {
+      "pair": [
+        "prompt_conflict",
+        "postprocessor_transform"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0,
+      "I_to": -0.01875,
+      "delta": -0.01875,
+      "se": 0.010757018332057744,
+      "ci": [
+        -0.03999507046648435,
+        0.002495070466484353
+      ],
+      "p": 0.08325837942768002,
+      "paired": true,
+      "p_adj": 0.7493254148491202,
+      "verdict": "no_interaction"
+    },
+    {
+      "pair": [
+        "prompt_conflict",
+        "guardrail_false_positive"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.00625,
+      "I_to": 0.0,
+      "delta": -0.00625,
+      "se": 0.0062499999999999995,
+      "ci": [
+        -0.018593726329796723,
+        0.006093726329796722
+      ],
+      "p": 0.31882994100268275,
+      "paired": true,
+      "p_adj": 0.9564898230080483,
+      "verdict": "no_interaction"
+    },
+    {
+      "pair": [
+        "memory_contamination",
+        "postprocessor_transform"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.00625,
+      "I_to": -0.0125,
+      "delta": -0.01875,
+      "se": 0.010757018332057748,
+      "ci": [
+        -0.03999507046648436,
+        0.00249507046648436
+      ],
+      "p": 0.08325837942768013,
+      "paired": true,
+      "p_adj": 0.7493254148491202,
+      "verdict": "no_interaction"
+    },
+    {
+      "pair": [
+        "memory_contamination",
+        "guardrail_false_positive"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.03125,
+      "I_to": 0.075,
+      "delta": 0.04375,
+      "se": 0.016220946451227344,
+      "ci": [
+        0.01171369219132197,
+        0.07578630780867802
+      ],
+      "p": 0.007748247581957271,
+      "paired": true,
+      "p_adj": 0.09297897098348726,
+      "verdict": "inconclusive"
+    },
+    {
+      "pair": [
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ],
+      "from": "T1",
+      "to": "T2",
+      "I_from": 0.0,
+      "I_to": 0.0,
+      "delta": 0.0,
+      "se": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "paired": true,
+      "p_adj": 1.0,
+      "verdict": "no_interaction"
+    }
+  ],
+  "higher_order": {
+    "T1": [
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "prompt_conflict"
+        ],
+        "order": 3,
+        "estimate": -0.0125,
+        "ci": [
+          -0.037187452659593445,
+          0.012187452659593444
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination"
+        ],
+        "order": 3,
+        "estimate": 0.0375,
+        "ci": [
+          0.007743372531733746,
+          0.06725662746826624
+        ],
+        "p": 0.013842236329842208,
+        "p_adj": 0.4567937988847929
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.00609372632979672
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.0125,
+        "ci": [
+          -0.037187452659593445,
+          0.012187452659593444
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "prompt_conflict",
+          "memory_contamination"
+        ],
+        "order": 3,
+        "estimate": 0.025,
+        "ci": [
+          0.0005465569123295488,
+          0.049453443087670454
+        ],
+        "p": 0.04515290675576135,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "prompt_conflict",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.00609372632979672
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "prompt_conflict",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.006093726329796722
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.0125,
+        "ci": [
+          -0.004901683426617436,
+          0.029901683426617438
+        ],
+        "p": 0.15794897146664807,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "memory_contamination",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.006093726329796722
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "prompt_conflict",
+          "memory_contamination"
+        ],
+        "order": 3,
+        "estimate": 0.00625,
+        "ci": [
+          -0.0308845460543513,
+          0.0433845460543513
+        ],
+        "p": 0.7400209299076431,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "prompt_conflict",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.006093726329796722
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "prompt_conflict",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.027674735994741503,
+          0.015174735994741501
+        ],
+        "p": 0.5653326990737606,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.0125,
+        "ci": [
+          -0.012187452659593444,
+          0.037187452659593445
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "memory_contamination",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.025,
+        "ci": [
+          -0.005076944851187815,
+          0.05507694485118782
+        ],
+        "p": 0.10264533239217372,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          -0.017511474316557567,
+          0.017511474316557567
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "prompt_conflict",
+          "memory_contamination",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.00625,
+        "ci": [
+          -0.00609372632979672,
+          0.018593726329796723
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      }
+    ],
+    "T2": [
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "prompt_conflict"
+        ],
+        "order": 3,
+        "estimate": 0.01875,
+        "ci": [
+          -0.008781886093497861,
+          0.04628188609349786
+        ],
+        "p": 0.18053126716290233,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.04338454605435129,
+          0.030884546054351293
+        ],
+        "p": 0.7400209299076432,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": -0.125,
+        "ci": [
+          -0.1767996395882272,
+          -0.0732003604117728
+        ],
+        "p": 4.2126396473389034e-06,
+        "p_adj": 0.00013901710836218382
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "calculator_failure",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.03125,
+        "ci": [
+          -0.05850201213173751,
+          -0.003997987868262491
+        ],
+        "p": 0.02487976170916286,
+        "p_adj": 0.6468738044382344
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "prompt_conflict",
+          "memory_contamination"
+        ],
+        "order": 3,
+        "estimate": 0.00625,
+        "ci": [
+          -0.015174735994741497,
+          0.027674735994741496
+        ],
+        "p": 0.5653326990737606,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "prompt_conflict",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.01875,
+        "ci": [
+          -0.002495070466484353,
+          0.03999507046648435
+        ],
+        "p": 0.08325837942768002,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "prompt_conflict",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.025,
+        "ci": [
+          0.0005465569123295488,
+          0.049453443087670454
+        ],
+        "p": 0.04515290675576135,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "memory_contamination",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.04375,
+        "ci": [
+          -0.07578630780867802,
+          -0.01171369219132197
+        ],
+        "p": 0.007748247581957271,
+        "p_adj": 0.22469917987676086
+      },
+      {
+        "term": [
+          "tool_corruption",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "prompt_conflict",
+          "memory_contamination"
+        ],
+        "order": 3,
+        "estimate": 0.0125,
+        "ci": [
+          -0.01776750818219304,
+          0.04276750818219304
+        ],
+        "p": 0.41592505737447266,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "prompt_conflict",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.0125,
+        "ci": [
+          -0.004901683426617436,
+          0.029901683426617438
+        ],
+        "p": 0.15794897146664807,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "prompt_conflict",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.00625,
+        "ci": [
+          -0.018593726329796723,
+          0.00609372632979672
+        ],
+        "p": 0.31882994100268275,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.0375,
+        "ci": [
+          0.007743372531733746,
+          0.06725662746826624
+        ],
+        "p": 0.013842236329842208,
+        "p_adj": 0.38758261723558185
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "memory_contamination",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": -0.0125,
+        "ci": [
+          -0.029901683426617438,
+          0.004901683426617436
+        ],
+        "p": 0.15794897146664807,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "calculator_failure",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "order": 3,
+        "estimate": 0.00625,
+        "ci": [
+          -0.015174735994741497,
+          0.027674735994741496
+        ],
+        "p": 0.5653326990737606,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "prompt_conflict",
+          "memory_contamination",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      },
+      {
+        "term": [
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        "order": 3,
+        "estimate": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "p_adj": 1.0
+      }
+    ]
+  },
+  "baseline": {
+    "T1": 0.7125,
+    "T2": 0.9
+  },
+  "evidence": [
+    {
+      "pair": [
+        "calculator_failure",
+        "memory_contamination"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "inconclusive",
+          "label": "INCONCLUSIVE",
+          "I": -0.0375,
+          "ci": [
+            -0.07999014093296872,
+            0.00499014093296872
+          ],
+          "p_adj": 0.9991005531321616,
+          "logit_consistent": true,
+          "stability": 0.86,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            -0.04289417671941883,
+            0.04289417671941883
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 0.25,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.0375,
+          "ci": [
+            -0.022876505968300917,
+            0.09787650596830091
+          ],
+          "p_adj": 0.9476938287998884,
+          "verdict": "inconclusive"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T2"
+      ],
+      "inconclusive_in": [
+        "T1"
+      ],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "prompt_conflict"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0125,
+          "ci": [
+            -0.004901683426617436,
+            0.029901683426617438
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.95,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": -0.01875,
+          "ci": [
+            -0.03999507046648435,
+            0.002495070466484353
+          ],
+          "p_adj": 0.7493254148491202,
+          "logit_consistent": true,
+          "stability": 0.87,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": -0.03125,
+          "ci": [
+            -0.05850201213173751,
+            -0.003997987868262491
+          ],
+          "p_adj": 0.27367737880079146,
+          "verdict": "inconclusive"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "prompt_conflict",
+        "postprocessor_transform"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 1.0,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": -0.01875,
+          "ci": [
+            -0.03999507046648435,
+            0.002495070466484353
+          ],
+          "p_adj": 0.7493254148491202,
+          "logit_consistent": true,
+          "stability": 0.8,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": -0.01875,
+          "ci": [
+            -0.03999507046648435,
+            0.002495070466484353
+          ],
+          "p_adj": 0.7493254148491202,
+          "verdict": "no_interaction"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "prompt_conflict"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0125,
+          "ci": [
+            -0.012187452659593444,
+            0.037187452659593445
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.86,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": -0.0125,
+          "ci": [
+            -0.037187452659593445,
+            0.012187452659593444
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.84,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": -0.025,
+          "ci": [
+            -0.05980336685323488,
+            0.00980336685323488
+          ],
+          "p_adj": 0.9476938287998884,
+          "verdict": "inconclusive"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "prompt_conflict",
+        "memory_contamination"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": -0.0125,
+          "ci": [
+            -0.037187452659593445,
+            0.012187452659593444
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.85,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": -0.00625,
+          "ci": [
+            -0.027674735994741496,
+            0.015174735994741497
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.97,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.00625,
+          "ci": [
+            -0.02649633991644383,
+            0.03899633991644383
+          ],
+          "p_adj": 1.0,
+          "verdict": "no_interaction"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "memory_contamination",
+        "postprocessor_transform"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.00625,
+          "ci": [
+            -0.015174735994741497,
+            0.027674735994741496
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.97,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": -0.0125,
+          "ci": [
+            -0.037187452659593445,
+            0.012187452659593444
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 0.83,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": -0.01875,
+          "ci": [
+            -0.03999507046648436,
+            0.00249507046648436
+          ],
+          "p_adj": 0.7493254148491202,
+          "verdict": "no_interaction"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "memory_contamination"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            -0.024764964475623836,
+            0.024764964475623836
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.92,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "inconclusive",
+          "label": "INCONCLUSIVE",
+          "I": 0.0375,
+          "ci": [
+            -0.008457195402276227,
+            0.08345719540227622
+          ],
+          "p_adj": 0.7633009253714392,
+          "logit_consistent": true,
+          "stability": 0.86,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.0375,
+          "ci": [
+            -0.0012138262609637726,
+            0.07621382626096376
+          ],
+          "p_adj": 0.575360622079781,
+          "verdict": "inconclusive"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1"
+      ],
+      "inconclusive_in": [
+        "T2"
+      ],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "postprocessor_transform"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            -0.024764964475623836,
+            0.024764964475623836
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 0.93,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "interaction_supported",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.15,
+          "ci": [
+            0.09407283599231547,
+            0.20592716400768452
+          ],
+          "p_adj": 5.411318186974027e-06,
+          "logit_consistent": true,
+          "stability": 1.0,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.15,
+          "ci": [
+            0.08883504974725023,
+            0.21116495025274976
+          ],
+          "p_adj": 4.5062708559105855e-05,
+          "verdict": "interaction_supported"
+        }
+      ],
+      "holds_in": [
+        "T2"
+      ],
+      "absent_in": [
+        "T1"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": true
+    },
+    {
+      "pair": [
+        "prompt_conflict",
+        "guardrail_false_positive"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.00625,
+          "ci": [
+            -0.006093726329796722,
+            0.018593726329796723
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 1.0,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 1.0,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": -0.00625,
+          "ci": [
+            -0.018593726329796723,
+            0.006093726329796722
+          ],
+          "p_adj": 0.9564898230080483,
+          "verdict": "no_interaction"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 1.0,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 1.0,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "p_adj": 1.0,
+          "verdict": "no_interaction"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1",
+        "T2"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "postprocessor_transform"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.00625,
+          "ci": [
+            -0.00609372632979672,
+            0.018593726329796723
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": false,
+          "stability": 1.0,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "interaction_supported",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.125,
+          "ci": [
+            0.0732003604117728,
+            0.1767996395882272
+          ],
+          "p_adj": 5.476431541540574e-05,
+          "logit_consistent": true,
+          "stability": 1.0,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.11875,
+          "ci": [
+            0.06514121613235772,
+            0.17235878386764225
+          ],
+          "p_adj": 0.0003066677825260748,
+          "verdict": "interaction_supported"
+        }
+      ],
+      "holds_in": [
+        "T2"
+      ],
+      "absent_in": [
+        "T1"
+      ],
+      "inconclusive_in": [],
+      "configuration_dependent": true
+    },
+    {
+      "pair": [
+        "calculator_failure",
+        "guardrail_false_positive"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "no_interaction",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.0125,
+          "ci": [
+            -0.017767508182193036,
+            0.042767508182193034
+          ],
+          "p_adj": 1.0,
+          "logit_consistent": true,
+          "stability": 0.61,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "inconclusive",
+          "label": "INCONCLUSIVE",
+          "I": 0.0375,
+          "ci": [
+            0.007743372531733746,
+            0.06725662746826624
+          ],
+          "p_adj": 0.13842236329842209,
+          "logit_consistent": true,
+          "stability": 0.54,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.025,
+          "ci": [
+            -0.009803366853234873,
+            0.059803366853234875
+          ],
+          "p_adj": 0.9476938287998884,
+          "verdict": "inconclusive"
+        }
+      ],
+      "holds_in": [],
+      "absent_in": [
+        "T1"
+      ],
+      "inconclusive_in": [
+        "T2"
+      ],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "memory_contamination",
+        "guardrail_false_positive"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "inconclusive",
+          "label": "INCONCLUSIVE",
+          "I": 0.03125,
+          "ci": [
+            0.003997987868262491,
+            0.05850201213173751
+          ],
+          "p_adj": 0.3234369022191172,
+          "logit_consistent": true,
+          "stability": 0.45,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "interaction_supported",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.075,
+          "ci": [
+            0.03374570183963885,
+            0.11625429816036115
+          ],
+          "p_adj": 0.004832130036504781,
+          "logit_consistent": false,
+          "stability": 0.89,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.04375,
+          "ci": [
+            0.01171369219132197,
+            0.07578630780867802
+          ],
+          "p_adj": 0.09297897098348726,
+          "verdict": "inconclusive"
+        }
+      ],
+      "holds_in": [
+        "T2"
+      ],
+      "absent_in": [],
+      "inconclusive_in": [
+        "T1"
+      ],
+      "configuration_dependent": false
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "calculator_failure"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "inconclusive",
+          "label": "INCONCLUSIVE",
+          "I": 0.05,
+          "ci": [
+            0.011634282006596247,
+            0.08836571799340376
+          ],
+          "p_adj": 0.15356123688753637,
+          "logit_consistent": false,
+          "stability": 0.62,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "interaction_supported",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.18125,
+          "ci": [
+            0.12091318669654304,
+            0.24158681330345694
+          ],
+          "p_adj": 2.701478405636996e-07,
+          "logit_consistent": true,
+          "stability": 1.0,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.13125,
+          "ci": [
+            0.06544348483409872,
+            0.19705651516590128
+          ],
+          "p_adj": 0.0015879812661451984,
+          "verdict": "interaction_supported"
+        }
+      ],
+      "holds_in": [
+        "T2"
+      ],
+      "absent_in": [],
+      "inconclusive_in": [
+        "T1"
+      ],
+      "configuration_dependent": true
+    },
+    {
+      "pair": [
+        "tool_corruption",
+        "guardrail_false_positive"
+      ],
+      "configs": {
+        "T1": {
+          "verdict": "interaction_supported",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.09375,
+          "ci": [
+            0.04809615573729321,
+            0.1394038442627068
+          ],
+          "p_adj": 0.00117181362468081,
+          "logit_consistent": false,
+          "stability": 0.96,
+          "n": 160
+        },
+        "T2": {
+          "verdict": "interaction_supported",
+          "label": "EXPERIMENTALLY_SUPPORTED",
+          "I": 0.1125,
+          "ci": [
+            0.06300878143290065,
+            0.16199121856709936
+          ],
+          "p_adj": 0.00016382393413504677,
+          "logit_consistent": true,
+          "stability": 0.99,
+          "n": 160
+        }
+      },
+      "shifts": [
+        {
+          "from": "T1",
+          "to": "T2",
+          "delta": 0.01875,
+          "ci": [
+            -0.002495070466484353,
+            0.03999507046648435
+          ],
+          "p_adj": 0.7493254148491202,
+          "verdict": "no_interaction"
+        }
+      ],
+      "holds_in": [
+        "T1",
+        "T2"
+      ],
+      "absent_in": [],
+      "inconclusive_in": [],
+      "configuration_dependent": false
+    }
+  ]
+}

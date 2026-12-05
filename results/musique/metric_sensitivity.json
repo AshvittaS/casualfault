@@ -1,0 +1,71 @@
+{
+  "f1": {
+    "healthy": {
+      "M1": 0.12050497811367375,
+      "M2": 0.19526801700714744,
+      "M3": 0.17351679164388195,
+      "M8": 0.13010563044887988
+    },
+    "supported": {
+      "M1": [],
+      "M2": [
+        "chunking_misconfig x prompt_template_bug"
+      ],
+      "M3": [
+        "chunking_misconfig x prompt_template_bug"
+      ],
+      "M8": []
+    },
+    "shifts": [
+      "M1->M2 prompt_template_bug x strict_output_parser +0.070"
+    ]
+  },
+  "em": {
+    "healthy": {
+      "M1": 0.06354515050167224,
+      "M2": 0.13377926421404682,
+      "M3": 0.09698996655518395,
+      "M8": 0.07692307692307693
+    },
+    "supported": {
+      "M1": [],
+      "M2": [
+        "chunking_misconfig x prompt_template_bug",
+        "prompt_template_bug x strict_output_parser"
+      ],
+      "M3": [],
+      "M8": []
+    },
+    "shifts": [
+      "M1->M2 prompt_template_bug x strict_output_parser +0.064"
+    ]
+  },
+  "agreement": {
+    "M1": {
+      "both": [],
+      "f1_only": [],
+      "em_only": []
+    },
+    "M2": {
+      "both": [
+        "chunking_misconfig x prompt_template_bug"
+      ],
+      "f1_only": [],
+      "em_only": [
+        "prompt_template_bug x strict_output_parser"
+      ]
+    },
+    "M3": {
+      "both": [],
+      "f1_only": [
+        "chunking_misconfig x prompt_template_bug"
+      ],
+      "em_only": []
+    },
+    "M8": {
+      "both": [],
+      "f1_only": [],
+      "em_only": []
+    }
+  }
+}

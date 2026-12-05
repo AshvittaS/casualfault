@@ -1,0 +1,76 @@
+# One-word entry points:
+#   docker compose run --rm test        # 43 tests (CPU)
+#   docker compose run --rm demo        # full pipeline with the mock reader + synthetic benchmarks + report
+#   docker compose up api               # website + API on http://localhost:8000 (mock / API models)
+#   docker compose up web-gpu           # website with local Hugging Face models on the GPU
+#   docker compose run --rm gpu         # real-LLM RAG experiment (NVIDIA GPU)
+services:
+  test:
+    build: .
+    image: causalfault:cpu
+    command: python -m pytest -q -p no:cacheprovider
+
+  demo:
+    image: causalfault:cpu
+    build: .
+    volumes:
+      - ./results-docker:/app/results
+    command: >
+      sh -c "python main.py synthetic &&
+             python experiments/run_breakdown.py --seeds 5 --only interaction_size n_faults &&
+             python experiments/run_repair_calibration.py --seeds 10 &&
+             python experiments/run_rag_experiment.py --backend mock --configs C1 C2 C4 --out results/rag &&
+             python experiments/make_report.py --results results &&
+             echo 'Report: results-docker/REPORT.md'"
+
+  api:            # website + API: http://localhost:8000
+    image: causalfault:cpu
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./results:/app/results          # evaluations of your models are saved here
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # reach Ollama / LM Studio running on the host
+    command: python main.py serve
+
+  web-gpu:        # same website, with local Hugging Face models on an NVIDIA GPU
+    image: causalfault:gpu
+    build:
+      context: .
+      dockerfile: Dockerfile.gpu
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./results:/app/results
+      - hf-cache:/hf-cache
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: python main.py serve
+
+  gpu:
+    build:
+      context: .
+      dockerfile: Dockerfile.gpu
+    image: causalfault:gpu
+    volumes:
+      - ./results:/app/results
+      - hf-cache:/hf-cache
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: python main.py rag
+
+volumes:
+  hf-cache:

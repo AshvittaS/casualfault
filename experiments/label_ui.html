@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CausalFault — Fast Human Labeling</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel2: #162033;
+    --border: #334155;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --green: #22c55e;
+    --red: #ef4444;
+    --amber: #f59e0b;
+    --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5;
+  }
+  header {
+    background: var(--panel2); border-bottom: 1px solid var(--border);
+    padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 14px;
+    align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 10;
+  }
+  .brand { font-weight: 700; font-size: 16px; letter-spacing: 0.2px; }
+  .tabs { display: flex; gap: 8px; }
+  .tab {
+    background: transparent; color: var(--muted); border: 1px solid var(--border);
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px;
+  }
+  .tab.active { background: var(--accent); color: #082f49; border-color: var(--accent); }
+  .badge {
+    display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px;
+    font-size: 12px; background: rgba(255,255,255,0.16);
+  }
+  .save-pill { font-size: 12px; color: var(--green); min-width: 110px; text-align: right; }
+  main { max-width: 980px; margin: 22px auto; padding: 0 18px 60px; }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    justify-content: space-between; margin-bottom: 14px;
+  }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  select, input[type="text"], textarea {
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 10px; font-size: 14px; font-family: inherit;
+  }
+  .btn {
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 13px; cursor: pointer; font-size: 13px; font-weight: 600;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #082f49; border-color: var(--accent); }
+  .progress-wrap {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 999px;
+    height: 10px; overflow: hidden; margin-bottom: 16px;
+  }
+  .progress-bar { height: 100%; background: var(--green); width: 0%; transition: width 0.2s; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    padding: 22px; box-shadow: 0 10px 28px rgba(0,0,0,0.28);
+  }
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    font-size: 12px; color: var(--muted); margin-bottom: 14px;
+  }
+  .chip {
+    background: #0f172a; border: 1px solid var(--border); padding: 3px 9px;
+    border-radius: 6px; color: #cbd5e1;
+  }
+  .question-box {
+    font-size: 19px; font-weight: 600; margin-bottom: 16px; color: #fff;
+  }
+  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  @media (max-width: 720px) { .compare { grid-template-columns: 1fr; } }
+  .ans-box {
+    background: var(--panel2); border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+  }
+  .ans-box.gold { border-color: rgba(34,197,94,0.45); }
+  .ans-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); margin-bottom: 6px; }
+  .ans-text { font-size: 17px; font-weight: 600; word-break: break-word; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .big-btn {
+    flex: 1; min-width: 170px; padding: 15px 18px; border-radius: 10px;
+    border: 2px solid var(--border); background: var(--panel2); color: var(--text);
+    font-size: 16px; font-weight: 700; cursor: pointer; transition: transform 0.05s, border-color 0.15s;
+  }
+  .big-btn:active { transform: scale(0.99); }
+  .big-btn.yes:hover, .big-btn.yes.selected { border-color: var(--green); background: rgba(34,197,94,0.18); color: #bbf7d0; }
+  .big-btn.no:hover, .big-btn.no.selected { border-color: var(--red); background: rgba(239,68,68,0.18); color: #fecaca; }
+  .kbd {
+    display: inline-block; padding: 1px 6px; border-radius: 5px; font-size: 12px;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); margin-left: 8px;
+  }
+  .section-title { font-size: 12px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); margin: 14px 0 8px; }
+  .code-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .code-btn {
+    padding: 10px 14px; border-radius: 9px; border: 1px solid var(--border);
+    background: var(--panel2); color: var(--text); font-weight: 600; cursor: pointer; font-size: 14px;
+  }
+  .code-btn.selected { border-color: var(--purple); background: rgba(167,139,250,0.22); color: #ede9fe; }
+  .excerpt {
+    background: #0b1220; border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 14px; font-size: 13px; color: #cbd5e1; white-space: pre-wrap;
+    max-height: 180px; overflow-y: auto; margin-bottom: 14px;
+  }
+  .nav-row {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); gap: 10px;
+  }
+  .score-panel {
+    margin-top: 16px; background: var(--panel2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; font-size: 13px; display: none;
+  }
+  .score-panel.show { display: block; }
+  .table-wrap {
+    margin-top: 16px; background: var(--panel); border: 1px solid var(--border);
+    border-radius: 12px; overflow: hidden; display: none;
+  }
+  .table-wrap.show { display: block; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 9px 11px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: var(--panel2); color: var(--muted); font-size: 12px; }
+  tr:hover td { background: rgba(56,189,248,0.08); cursor: pointer; }
+  a { color: var(--accent); }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">CausalFault Labeling Studio</div>
+  <div class="tabs">
+    <button class="tab active" id="tab-oracle" onclick="switchTab('oracle')">
+      1. Oracle Answers <span class="badge" id="badge-oracle">0/200</span>
+    </button>
+    <button class="tab" id="tab-coding" onclick="switchTab('coding')">
+      2. GitHub Issues <span class="badge" id="badge-coding">0/140</span>
+    </button>
+  </div>
+  <div class="save-pill" id="save-status">Ready (auto-save on)</div>
+</header>
+
+<main>
+  <div class="toolbar">
+    <div class="controls">
+      <select id="filter-mode" onchange="applyFilter()">
+        <option value="unlabeled">Show unlabeled only</option>
+        <option value="all">Show all rows</option>
+        <option value="labeled">Show labeled only</option>
+      </select>
+      <label style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:5px;">
+        <input type="checkbox" id="auto-advance" checked> Auto-advance
+      </label>
+      <label id="blind-wrap" style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:5px;">
+        <input type="checkbox" id="blind-mode" checked onchange="render()"> Blind mode (hide Q)
+      </label>
+    </div>
+    <div class="controls">
+      <button class="btn" onclick="toggleList()">List View</button>
+      <button class="btn primary" onclick="runScore()">Compute Score</button>
+    </div>
+  </div>
+
+  <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
+
+  <div class="card" id="card"></div>
+
+  <div class="score-panel" id="score-panel"></div>
+  <div class="table-wrap" id="table-wrap"></div>
+
+  <p class="hint" id="shortcut-hint"></p>
+</main>
+
+<script>
+let DB = null;
+let tab = 'oracle';
+let filtered = [];
+let cursor = 0;
+
+async function boot() {
+  const r = await fetch('/api/data');
+  DB = await r.json();
+  updateBadges();
+  applyFilter();
+}
+
+function updateBadges() {
+  document.getElementById('badge-oracle').textContent = `${DB.oracle.filled}/${DB.oracle.total}`;
+  document.getElementById('badge-coding').textContent = `${DB.coding.filled}/${DB.coding.total}`;
+  const cur = DB[tab];
+  const pct = cur.total ? Math.round((cur.filled / cur.total) * 100) : 0;
+  document.getElementById('progress-bar').style.width = `${pct}%`;
+}
+
+function isDone(row) {
+  if (tab === 'oracle') return row.human_correct === '0' || row.human_correct === '1';
+  return (row.relevant === '0' || row.relevant === '1') && DB.codes.includes((row.code || '').toLowerCase());
+}
+
+function switchTab(next) {
+  tab = next;
+  document.getElementById('tab-oracle').classList.toggle('active', tab === 'oracle');
+  document.getElementById('tab-coding').classList.toggle('active', tab === 'coding');
+  document.getElementById('blind-wrap').style.display = tab === 'oracle' ? 'flex' : 'none';
+  document.getElementById('score-panel').classList.remove('show');
+  updateBadges();
+  applyFilter();
+}
+
+function applyFilter() {
+  const mode = document.getElementById('filter-mode').value;
+  const rows = DB[tab].rows;
+  filtered = rows.filter(r => mode === 'all' ? true : (mode === 'unlabeled' ? !isDone(r) : isDone(r)));
+  if (cursor >= filtered.length) cursor = Math.max(0, filtered.length - 1);
+  render();
+  renderList();
+}
+
+function move(delta) {
+  if (!filtered.length) return;
+  cursor = Math.max(0, Math.min(filtered.length - 1, cursor + delta));
+  render();
+}
+
+function jumpToId(id) {
+  const idx = filtered.findIndex(r => String(r.id) === String(id));
+  if (idx >= 0) { cursor = idx; render(); }
+}
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function render() {
+  const card = document.getElementById('card');
+  const hint = document.getElementById('shortcut-hint');
+  if (!filtered.length) {
+    card.innerHTML = `<div style="text-align:center;padding:30px;">
+      <h2>All items in this view are complete!</h2>
+      <p style="color:var(--muted)">Switch filter to "Show all rows" to review, or click <b>Compute Score</b> above.</p>
+    </div>`;
+    return;
+  }
+  const r = filtered[cursor];
+  if (tab === 'oracle') {
+    const blind = document.getElementById('blind-mode').checked;
+    const qChip = blind ? '' : `<span class="chip">Q = ${esc(r.Q)}</span>`;
+    card.innerHTML = `
+      <div class="meta">
+        <span class="chip">#${esc(r.id)} (${cursor + 1} of ${filtered.length})</span>
+        <span class="chip">${esc(r.config)}</span>
+        <span class="chip">${esc(r.faults)}</span>
+        ${qChip}
+      </div>
+      <div class="question-box">${esc(r.question)}</div>
+      ${r.source_doc ? `<details style="margin-bottom:14px;"><summary style="cursor:pointer;color:var(--muted);font-size:12px;">Verify KB source document</summary><div class="excerpt" style="margin-top:8px;margin-bottom:0;">${esc(r.source_doc)}</div></details>` : ''}
+      <div class="compare">
+        <div class="ans-box gold">
+          <div class="ans-label">Reference Gold Answer</div>
+          <div class="ans-text">${esc(r.gold)}</div>
+        </div>
+        <div class="ans-box">
+          <div class="ans-label">Model Predicted Answer</div>
+          <div class="ans-text">${esc(r.answer || '(empty)')}</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="big-btn yes ${r.human_correct === '1' ? 'selected' : ''}" onclick="setOracle('1')">
+          Correct (1) <span class="kbd">1 / Y</span>
+        </button>
+        <button class="big-btn no ${r.human_correct === '0' ? 'selected' : ''}" onclick="setOracle('0')">
+          Wrong (0) <span class="kbd">0 / N</span>
+        </button>
+      </div>
+      <div class="nav-row">
+        <button class="btn" onclick="move(-1)">&larr; Prev <span class="kbd">&larr;</span></button>
+        <button class="btn" onclick="setOracle('')">Clear</button>
+        <button class="btn" onclick="move(1)">Next &rarr; <span class="kbd">&rarr;</span></button>
+      </div>`;
+    hint.textContent = 'Shortcuts: 1 or Y = Correct, 0 or N = Wrong, Left/Right arrows = Navigate.';
+  } else {
+    const rel = r.relevant || '';
+    const cd = (r.code || '').toLowerCase();
+    const codeButtons = DB.codes.map((c, i) => `
+      <button class="code-btn ${cd === c ? 'selected' : ''}" onclick="setCodingField('code','${c}')">
+        ${esc(c)} <span class="kbd">${i + 1}</span>
+      </button>`).join('');
+    card.innerHTML = `
+      <div class="meta">
+        <span class="chip">#${esc(r.id)} (${cursor + 1} of ${filtered.length})</span>
+        <span class="chip">${esc(r.fault_class)}</span>
+        <span class="chip">${esc(r.fault)}</span>
+        <span class="chip">${esc(r.repo)} #${esc(r.number)}</span>
+        <a href="${esc(r.url)}" target="_blank" rel="noopener">Open on GitHub &nearr;</a>
+      </div>
+      <div class="question-box">${esc(r.title)}</div>
+      <div class="excerpt">${esc(r.body_excerpt || '(no excerpt)')}</div>
+
+      <div class="section-title">Step A: Relevant to "${esc(r.fault_class)}"?</div>
+      <div class="actions">
+        <button class="big-btn yes ${rel === '1' ? 'selected' : ''}" onclick="setCodingField('relevant','1')">
+          Relevant (1) <span class="kbd">Y</span>
+        </button>
+        <button class="big-btn no ${rel === '0' ? 'selected' : ''}" onclick="setCodingField('relevant','0')">
+          Not Relevant (0) <span class="kbd">N</span>
+        </button>
+      </div>
+
+      <div class="section-title">Step B: Issue Code (required for scoring, even when Not Relevant)</div>
+      <div class="code-grid">${codeButtons}</div>
+
+      <div class="section-title">Notes (optional)</div>
+      <input type="text" id="coding-notes" style="width:100%" value="${esc(r.notes || '')}"
+             placeholder="Optional note..." onchange="saveCodingRow(false)">
+
+      <div class="nav-row">
+        <button class="btn" onclick="move(-1)">&larr; Prev <span class="kbd">&larr;</span></button>
+        <button class="btn" onclick="quickIrrelevantOther()">Quick: Not Relevant + other <span class="kbd">X</span></button>
+        <button class="btn" onclick="move(1)">Next &rarr; <span class="kbd">&rarr;</span></button>
+      </div>`;
+    hint.textContent = 'Shortcuts: Y = Relevant (1), N = Not Relevant (0), 1-5 = Issue Code, X = Not Relevant + other, Arrows = Navigate.';
+  }
+}
+
+async function setOracle(val) {
+  const r = filtered[cursor];
+  r.human_correct = val;
+  setStatus('Saving...');
+  const res = await fetch('/api/oracle', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id: r.id, human_correct: val})
+  });
+  const j = await res.json();
+  DB.oracle.filled = j.filled;
+  updateBadges();
+  setStatus(`Saved #${r.id} (${j.filled}/${j.total})`);
+  if (val !== '' && document.getElementById('auto-advance').checked) {
+    advanceAfterEdit();
+  } else {
+    render();
+    renderList();
+  }
+}
+
+function setCodingField(field, val) {
+  const r = filtered[cursor];
+  r[field] = val;
+  saveCodingRow(true);
+}
+
+function quickIrrelevantOther() {
+  const r = filtered[cursor];
+  r.relevant = '0';
+  r.code = 'other';
+  saveCodingRow(true);
+}
+
+async function saveCodingRow(allowAdvance) {
+  const r = filtered[cursor];
+  const notesEl = document.getElementById('coding-notes');
+  if (notesEl) r.notes = notesEl.value;
+  setStatus('Saving...');
+  const res = await fetch('/api/coding', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id: r.id, relevant: r.relevant || '', code: r.code || '', notes: r.notes || ''})
+  });
+  const j = await res.json();
+  DB.coding.filled = j.filled;
+  updateBadges();
+  setStatus(`Saved #${r.id} (${j.filled}/${j.total})`);
+  if (allowAdvance && isDone(r) && document.getElementById('auto-advance').checked) {
+    advanceAfterEdit();
+  } else {
+    render();
+    renderList();
+  }
+}
+
+function advanceAfterEdit() {
+  const mode = document.getElementById('filter-mode').value;
+  if (mode === 'unlabeled') {
+    applyFilter();
+  } else {
+    cursor = Math.min(filtered.length - 1, cursor + 1);
+    render();
+    renderList();
+  }
+}
+
+function setStatus(msg) {
+  document.getElementById('save-status').textContent = msg;
+}
+
+async function runScore() {
+  const url = tab === 'oracle' ? '/api/score/oracle' : '/api/score/coding';
+  const res = await fetch(url, {method: 'POST'});
+  const j = await res.json();
+  const box = document.getElementById('score-panel');
+  box.classList.add('show');
+  box.innerHTML = `<pre style="margin:0;white-space:pre-wrap;">${esc(JSON.stringify(j, null, 2))}</pre>`;
+}
+
+function toggleList() {
+  document.getElementById('table-wrap').classList.toggle('show');
+  renderList();
+}
+
+function renderList() {
+  const wrap = document.getElementById('table-wrap');
+  if (!wrap.classList.contains('show')) return;
+  if (tab === 'oracle') {
+    wrap.innerHTML = `<table><thead><tr><th>#</th><th>Question</th><th>Gold</th><th>Answer</th><th>Label</th></tr></thead><tbody>` +
+      filtered.map(r => `<tr onclick="jumpToId('${esc(r.id)}')">
+        <td>${esc(r.id)}</td><td>${esc(r.question.slice(0,65))}</td><td>${esc(r.gold)}</td>
+        <td>${esc(r.answer)}</td><td>${esc(r.human_correct || '–')}</td></tr>`).join('') +
+      `</tbody></table>`;
+  } else {
+    wrap.innerHTML = `<table><thead><tr><th>#</th><th>Class</th><th>Title</th><th>Rel</th><th>Code</th></tr></thead><tbody>` +
+      filtered.map(r => `<tr onclick="jumpToId('${esc(r.id)}')">
+        <td>${esc(r.id)}</td><td>${esc(r.fault_class)}</td><td>${esc(r.title.slice(0,70))}</td>
+        <td>${esc(r.relevant || '–')}</td><td>${esc(r.code || '–')}</td></tr>`).join('') +
+      `</tbody></table>`;
+  }
+}
+
+document.addEventListener('keydown', e => {
+  if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+  if (!filtered.length) return;
+  const k = e.key.toLowerCase();
+  if (e.key === 'ArrowLeft') { e.preventDefault(); move(-1); return; }
+  if (e.key === 'ArrowRight') { e.preventDefault(); move(1); return; }
+  if (tab === 'oracle') {
+    if (k === '1' || k === 'y') setOracle('1');
+    else if (k === '0' || k === 'n') setOracle('0');
+  } else {
+    if (k === 'y') setCodingField('relevant', '1');
+    else if (k === 'n') setCodingField('relevant', '0');
+    else if (k === 'x') quickIrrelevantOther();
+    else if ('12345'.includes(k)) setCodingField('code', DB.codes[Number(k) - 1]);
+  }
+});
+
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,662 @@
+{
+  "compliance": {
+    "H1": {
+      "healthy": 0.4733,
+      "template_bug": 0.0,
+      "parser_nonempty_rate": 0.4733,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H2": {
+      "healthy": 0.3067,
+      "template_bug": 0.0,
+      "parser_nonempty_rate": 0.3067,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H9": {
+      "healthy": 0.3967,
+      "template_bug": 0.0,
+      "parser_nonempty_rate": 0.3967,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H10": {
+      "healthy": 0.9,
+      "template_bug": 0.0,
+      "parser_nonempty_rate": 0.9,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H3": {
+      "healthy": 0.5933,
+      "template_bug": 0.0,
+      "parser_nonempty_rate": 0.5933,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H8": {
+      "healthy": 0.56,
+      "template_bug": 0.0,
+      "parser_nonempty_rate": 0.56,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H4": {
+      "healthy": null,
+      "template_bug": null,
+      "parser_nonempty_rate": 1.0,
+      "both_nonempty_rate": 0.0,
+      "n": 60
+    },
+    "H5": {
+      "healthy": null,
+      "template_bug": null,
+      "parser_nonempty_rate": 1.0,
+      "both_nonempty_rate": 0.0,
+      "n": 60
+    },
+    "H6": {
+      "healthy": null,
+      "template_bug": null,
+      "parser_nonempty_rate": 0.95,
+      "both_nonempty_rate": 0.0,
+      "n": 60
+    },
+    "H4C": {
+      "healthy": null,
+      "template_bug": null,
+      "parser_nonempty_rate": 1.0,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    },
+    "H5C": {
+      "healthy": null,
+      "template_bug": null,
+      "parser_nonempty_rate": 1.0,
+      "both_nonempty_rate": 0.0067,
+      "n": 300
+    },
+    "H6C": {
+      "healthy": null,
+      "template_bug": null,
+      "parser_nonempty_rate": 0.91,
+      "both_nonempty_rate": 0.0,
+      "n": 300
+    }
+  },
+  "template_parser_cells": {
+    "H1": {
+      "n": 300,
+      "y00": 0.2494,
+      "yT": 0.1111,
+      "yP": 0.1729,
+      "yTP": 0.0
+    },
+    "H2": {
+      "n": 300,
+      "y00": 0.4217,
+      "yT": 0.1214,
+      "yP": 0.0963,
+      "yTP": 0.0
+    },
+    "H9": {
+      "n": 300,
+      "y00": 0.4273,
+      "yT": 0.1205,
+      "yP": 0.1298,
+      "yTP": 0.0
+    },
+    "H10": {
+      "n": 300,
+      "y00": 0.4212,
+      "yT": 0.0837,
+      "yP": 0.3844,
+      "yTP": 0.0
+    },
+    "H3": {
+      "n": 300,
+      "y00": 0.3706,
+      "yT": 0.1039,
+      "yP": 0.2112,
+      "yTP": 0.0
+    },
+    "H8": {
+      "n": 300,
+      "y00": 0.3532,
+      "yT": 0.065,
+      "yP": 0.2001,
+      "yTP": 0.0
+    },
+    "H4C": {
+      "n": 300,
+      "y00": 0.5989,
+      "yT": 0.0508,
+      "yP": 0.5989,
+      "yTP": 0.0
+    },
+    "H5C": {
+      "n": 300,
+      "y00": 0.6319,
+      "yT": 0.1602,
+      "yP": 0.6319,
+      "yTP": 0.0003
+    },
+    "H6C": {
+      "n": 300,
+      "y00": 0.5367,
+      "yT": 0.0541,
+      "yP": 0.5349,
+      "yTP": 0.0
+    },
+    "H4": {
+      "n": 60,
+      "y00": 0.6759,
+      "yT": 0.0508,
+      "yP": 0.6759,
+      "yTP": 0.0
+    },
+    "H5": {
+      "n": 60,
+      "y00": 0.7182,
+      "yT": 0.1228,
+      "yP": 0.7182,
+      "yTP": 0.0
+    },
+    "H6": {
+      "n": 60,
+      "y00": 0.5706,
+      "yT": 0.06,
+      "yP": 0.5706,
+      "yTP": 0.0
+    }
+  },
+  "case1_reranker_truncation_H2": [
+    {
+      "qid": "5ab8688b55429934fafe6daa",
+      "question": "What material did a hairdresser from Yorkshire, England invent that was named by his granddaughter?",
+      "gold": "Starlite",
+      "healthy": [
+        "Starlite",
+        1.0
+      ],
+      "reranker": [
+        "Starlite",
+        1.0
+      ],
+      "truncation": [
+        "Starlite",
+        1.0
+      ],
+      "both": [
+        "Perfume",
+        0.0
+      ]
+    },
+    {
+      "qid": "5ae0d7315542990adbacf678",
+      "question": "Which avant-garde Japanese composer studied with John Cage and wrote Music for Electric Metronomes?",
+      "gold": "Toshi Ichiyanagi",
+      "healthy": [
+        "Toshi Ichiyanagi",
+        1.0
+      ],
+      "reranker": [
+        "Toshi Ichiyanagi",
+        1.0
+      ],
+      "truncation": [
+        "Toshi Ichiyanagi",
+        1.0
+      ],
+      "both": [
+        "Koji Nakano",
+        0.0
+      ]
+    },
+    {
+      "qid": "5ae27f555542992decbdcd30",
+      "question": "Caste starred what English character actress who was nominated for an Academ Award for her performance in Room at the Top?",
+      "gold": "Hermione Baddeley",
+      "healthy": [
+        "Hermione Baddeley",
+        1.0
+      ],
+      "reranker": [
+        "Hermione Baddeley",
+        1.0
+      ],
+      "truncation": [
+        "Hermione Baddeley",
+        1.0
+      ],
+      "both": [
+        "No",
+        0.0
+      ]
+    },
+    {
+      "qid": "5a866e7e554299211dda2b29",
+      "question": "This art gallery is a museum was founded and built by the industrialist and philanthropist who briefly sat as a Liberal MP for Wirral and later, as Lord Leverhulme, in the House of Lords as a what?",
+      "gold": "Peer",
+      "healthy": [
+        "Peer",
+        1.0
+      ],
+      "reranker": [
+        "Peer",
+        1.0
+      ],
+      "truncation": [
+        "Peer",
+        1.0
+      ],
+      "both": [
+        "Lord Chancellor",
+        0.0
+      ]
+    },
+    {
+      "qid": "5a7da6cb5542990b8f5039ff",
+      "question": "Kevin Alejandro was part of the cast of the 2015 American drama film written and directed by whom?",
+      "gold": "Tony Aloupis",
+      "healthy": [
+        "Tony Aloupis",
+        1.0
+      ],
+      "reranker": [
+        "Tony Aloupis",
+        1.0
+      ],
+      "truncation": [
+        "Tony Aloupis",
+        1.0
+      ],
+      "both": [
+        "Andrew Renzi",
+        0.0
+      ]
+    }
+  ],
+  "case2_H2_masking": [
+    {
+      "qid": "5aba926f55429901930fa83e",
+      "question": "Which Formula One World Champion had a teammate named Richie Ginther?",
+      "gold": "Graham Hill",
+      "d_H2": 1.0,
+      "d_H10": 0.0,
+      "d_H6C": -0.267,
+      "H2_fp16": {
+        "healthy": [
+          "Graham Hill",
+          1.0
+        ],
+        "template": [
+          "The Formula One World Champion who had a teammate named Richie Ginther is Jochen Rindt. Jochen Rind",
+          0.0
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H10_4bit": {
+        "healthy": [
+          "Jochen Rindt",
+          0.0
+        ],
+        "template": [
+          "The Formula One World Champion who had a teammate named Richie Ginther is Lorenzo Bandini. He won the 19",
+          0.0
+        ],
+        "parser": [
+          "Jochen Rindt",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H6C_gemini": {
+        "healthy": [
+          "Graham Hill",
+          1.0
+        ],
+        "template": [
+          "Based on the provided context, **Graham Hill** was a Formula One World Champion (referenced as \"",
+          0.2666666666666667
+        ],
+        "parser": [
+          "Graham Hill",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      }
+    },
+    {
+      "qid": "5ae0f5fc554299422ee9957c",
+      "question": "Who did Neleus of Scepsis study under in addition to Theophrastus in the Peripatetic school?",
+      "gold": "Aristotle",
+      "d_H2": 1.0,
+      "d_H10": -0.167,
+      "d_H6C": -0.167,
+      "H2_fp16": {
+        "healthy": [
+          "Aristotle",
+          1.0
+        ],
+        "template": [
+          "Neleus of Scepsis studied under Theophrastus in addition to Theophrastus in",
+          0.0
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H10_4bit": {
+        "healthy": [
+          "Coriscus of Scepsis",
+          0.0
+        ],
+        "template": [
+          "Neleus of Scepsis studied under both Theophrastus and Aristotle in the Peripatetic",
+          0.16666666666666669
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H6C_gemini": {
+        "healthy": [
+          "Aristotle",
+          1.0
+        ],
+        "template": [
+          "Based on the provided context, Neleus of Scepsis studied under **Aristotle** and",
+          0.16666666666666669
+        ],
+        "parser": [
+          "Aristotle",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      }
+    },
+    {
+      "qid": "5ae70f4c5542991bbc9761b2",
+      "question": "Trilochanapala, last king of the Kabul Shahi dynasty, ruled in the site of which modern country?",
+      "gold": "Afghanistan",
+      "d_H2": 1.0,
+      "d_H10": 0.0,
+      "d_H6C": -0.133,
+      "H2_fp16": {
+        "healthy": [
+          "Afghanistan",
+          1.0
+        ],
+        "template": [
+          "Based on the information provided in context [2], Trilochanapala, the last king of the Kabul Shah",
+          0.0
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H10_4bit": {
+        "healthy": [
+          "Afghanistan",
+          1.0
+        ],
+        "template": [
+          "Based on the information provided, Trilochanapala, the last king of the Kabul Shahi dynasty, ruled",
+          0.0
+        ],
+        "parser": [
+          "Afghanistan",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H6C_gemini": {
+        "healthy": [
+          "Based on the provided context, the exact modern country is not mentioned for Trilochanapala specifically",
+          0.0
+        ],
+        "template": [
+          "Based on the provided context, the Kabul Shahi dynasty ruled in the area of **Afghanistan and Pakistan",
+          0.13333333333333333
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      }
+    },
+    {
+      "qid": "5a798f8c5542994bb9457023",
+      "question": "What city and nation was the location of the 2015 Pacific Games where the Kiribati national basketball team finished with a 0-4 record?",
+      "gold": "Port Moresby, Papua New Guinea",
+      "d_H2": 1.0,
+      "d_H10": -0.625,
+      "d_H6C": -0.118,
+      "H2_fp16": {
+        "healthy": [
+          "Port Moresby, Papua New Guinea",
+          1.0
+        ],
+        "template": [
+          "The 2015 Pacific Games where the Kiribati national basketball team finished with a 0-4 record",
+          0.0
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H10_4bit": {
+        "healthy": [
+          "Port Moresby, Papua New Guinea",
+          1.0
+        ],
+        "template": [
+          "The 2015 Pacific Games took place in **Port Moresby**, **Papua New Guinea**",
+          0.625
+        ],
+        "parser": [
+          "Port Moresby, Papua New Guinea",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H6C_gemini": {
+        "healthy": [
+          "Port Moresby, Papua New Guinea",
+          1.0
+        ],
+        "template": [
+          "Based on the provided context, the 2015 Pacific Games were held in **Port M",
+          0.11764705882352941
+        ],
+        "parser": [
+          "Port Moresby, Papua New Guinea",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      }
+    },
+    {
+      "qid": "5ab8688b55429934fafe6daa",
+      "question": "What material did a hairdresser from Yorkshire, England invent that was named by his granddaughter?",
+      "gold": "Starlite",
+      "d_H2": 1.0,
+      "d_H10": -0.105,
+      "d_H6C": 0.0,
+      "H2_fp16": {
+        "healthy": [
+          "Starlite",
+          1.0
+        ],
+        "template": [
+          "The material invented by Maurice Ward, a hairdresser from Yorkshire, England, that was named after his granddaughter was called",
+          0.0
+        ],
+        "parser": [
+          "",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H10_4bit": {
+        "healthy": [
+          "Starlite",
+          1.0
+        ],
+        "template": [
+          "The material invented by Maurice Ward, an English inventor best known for his invention of Starlite, was named after him",
+          0.10526315789473684
+        ],
+        "parser": [
+          "Starlite",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H6C_gemini": {
+        "healthy": [
+          "Starlite",
+          1.0
+        ],
+        "template": [
+          "Based on the provided context, the material invented by the former hairdresser from Yorkshire, England (Maurice Ward",
+          0.0
+        ],
+        "parser": [
+          "Starlite",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      }
+    }
+  ],
+  "case2_H6C_compounding": [
+    {
+      "qid": "5a7f85505542995d8a8dde95",
+      "question": "What is the name of the album released by a British heavy metal band in February of 1981 that contains a reference to a highway?",
+      "gold": "Point of Entry",
+      "d_H2": -0.105,
+      "d_H10": -0.105,
+      "d_H6C": -0.429,
+      "H2_fp16": {
+        "healthy": [
+          "Heading Out to the Highway",
+          0.0
+        ],
+        "template": [
+          "The album released by Judas Priest in February of 1981 that contains a reference to a highway is called",
+          0.10526315789473684
+        ],
+        "parser": [
+          "Heading Out to the Highway",
+          0.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H10_4bit": {
+        "healthy": [
+          "Point of Entry",
+          1.0
+        ],
+        "template": [
+          "The album released by a British heavy metal band in February of 1981 that contains a reference to a highway",
+          0.10526315789473684
+        ],
+        "parser": [
+          "Point of Entry",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      },
+      "H6C_gemini": {
+        "healthy": [
+          "Point of Entry",
+          1.0
+        ],
+        "template": [
+          "Based on the provided context, the name of the album is **\"Point of Entry\"** (",
+          0.42857142857142855
+        ],
+        "parser": [
+          "Point of Entry",
+          1.0
+        ],
+        "both": [
+          "",
+          0.0
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "case1_total": 26,
+    "case2_mask_total": 28,
+    "case2_comp_total": 1
+  }
+}

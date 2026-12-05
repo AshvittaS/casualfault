@@ -1,0 +1,529 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_questions": 40,
+  "design": "pairwise",
+  "cells": 22,
+  "top_k": 3,
+  "prompt": "P1",
+  "theta": 0.8,
+  "healthy_quality": 0.95,
+  "release_decision_healthy": {
+    "decision": "RELEASE",
+    "mean": 0.95,
+    "lcb": 0.8995258009165156,
+    "ucb": 1.0004741990834845,
+    "reasons": [
+      "LCB 0.900 >= theta 0.8"
+    ],
+    "confidence": 0.9999938774039276,
+    "supporting_findings": []
+  },
+  "main_effects": {
+    "retrieval_degradation": {
+      "effect": -0.05,
+      "ci": [
+        -0.11059422616353987,
+        0.010594226163539854
+      ],
+      "p": 0.10311785419190188
+    },
+    "context_truncation": {
+      "effect": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    },
+    "prompt_conflict": {
+      "effect": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    },
+    "memory_contamination": {
+      "effect": -0.175,
+      "ci": [
+        -0.29806745511294874,
+        -0.05193254488705126
+      ],
+      "p": 0.006491704658032462
+    },
+    "postprocessor_transform": {
+      "effect": -0.2,
+      "ci": [
+        -0.25687317323937164,
+        -0.1431268267606284
+      ],
+      "p": 1.5001945350428757e-08
+    },
+    "guardrail_false_positive": {
+      "effect": -0.15,
+      "ci": [
+        -0.2656517779686285,
+        -0.03434822203137153
+      ],
+      "p": 0.012359142085013979
+    }
+  },
+  "pairs": [
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "context_truncation"
+      ],
+      "I": -0.5875,
+      "ci": [
+        -0.7448763492683744,
+        -0.4301236507316256
+      ],
+      "p_adj": 5.701370989220375e-08,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": -0.04999999999999993,
+      "main_j": 0.0,
+      "cell_means": [
+        0.95,
+        0.9,
+        0.95,
+        0.3125
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.04999999999999993,
+      "main_j": -0.1499999999999999,
+      "cell_means": [
+        0.95,
+        0.9,
+        0.8,
+        0.75
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "prompt_conflict"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.19999999999999996,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.75,
+        0.75
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.1499999999999999,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.8,
+        0.8
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "prompt_conflict",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.19999999999999996,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.75,
+        0.75
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "prompt_conflict",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.1499999999999999,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.8,
+        0.8
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.19999999999999996,
+      "main_j": -0.1499999999999999,
+      "cell_means": [
+        0.95,
+        0.75,
+        0.8,
+        0.6
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "memory_contamination"
+      ],
+      "I": 0.0125,
+      "ci": [
+        -0.0929974886701615,
+        0.1179974886701615
+      ],
+      "p_adj": 1.0,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.04999999999999993,
+      "main_j": -0.17499999999999993,
+      "cell_means": [
+        0.95,
+        0.9,
+        0.775,
+        0.7375
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "prompt_conflict"
+      ],
+      "I": 0.025,
+      "ci": [
+        -0.025567273000919016,
+        0.07556727300091902
+      ],
+      "p_adj": 1.0,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.04999999999999993,
+      "main_j": 0.0,
+      "cell_means": [
+        0.95,
+        0.9,
+        0.95,
+        0.925
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "memory_contamination",
+        "guardrail_false_positive"
+      ],
+      "I": 0.025,
+      "ci": [
+        -0.025567273000919016,
+        0.07556727300091902
+      ],
+      "p_adj": 1.0,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.17499999999999993,
+      "main_j": -0.1499999999999999,
+      "cell_means": [
+        0.95,
+        0.775,
+        0.8,
+        0.65
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "postprocessor_transform"
+      ],
+      "I": 0.03333333333333334,
+      "ci": [
+        -0.005217259322876158,
+        0.07188392598954284
+      ],
+      "p_adj": 1.0,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.04999999999999993,
+      "main_j": -0.19999999999999996,
+      "cell_means": [
+        0.95,
+        0.9,
+        0.75,
+        0.7333333333333333
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "memory_contamination",
+        "postprocessor_transform"
+      ],
+      "I": 0.03333333333333334,
+      "ci": [
+        0.0009443570589533629,
+        0.06572230960771332
+      ],
+      "p_adj": 0.6157730168348106,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": -0.17499999999999993,
+      "main_j": -0.19999999999999996,
+      "cell_means": [
+        0.95,
+        0.775,
+        0.75,
+        0.6083333333333333
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "prompt_conflict",
+        "memory_contamination"
+      ],
+      "I": 0.05,
+      "ci": [
+        -0.02059013723237936,
+        0.12059013723237937
+      ],
+      "p_adj": 1.0,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.17499999999999993,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.775,
+        0.825
+      ],
+      "n": 40
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "memory_contamination"
+      ],
+      "I": 0.1,
+      "ci": [
+        -0.02118845232707972,
+        0.22118845232707973
+      ],
+      "p_adj": 1.0,
+      "verdict": "inconclusive",
+      "logit_consistent": false,
+      "main_i": 0.0,
+      "main_j": -0.17499999999999993,
+      "cell_means": [
+        0.95,
+        0.95,
+        0.775,
+        0.875
+      ],
+      "n": 40
+    }
+  ],
+  "three_way": [],
+  "supported": [
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "context_truncation"
+      ],
+      "I": -0.5875,
+      "ci": [
+        -0.7448763492683744,
+        -0.4301236507316256
+      ],
+      "p_adj": 5.701370989220375e-08,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": -0.04999999999999993,
+      "main_j": 0.0,
+      "cell_means": [
+        0.95,
+        0.9,
+        0.95,
+        0.3125
+      ],
+      "n": 40
+    }
+  ],
+  "repair": {
+    "sets": [
+      [
+        "context_truncation",
+        "memory_contamination",
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ]
+    ],
+    "cost": 6.0,
+    "verifications": 5,
+    "verified_mean": 0.925,
+    "success": true,
+    "fix_all_cost": 10.0
+  },
+  "samples": [
+    {
+      "question": "In what year was Lissk Collective founded?",
+      "gold": "1911",
+      "answer": "1911",
+      "score": 1.0
+    },
+    {
+      "question": "Who is the current chief executive of Danfen Systems?",
+      "gold": "Elka Linde",
+      "answer": "Elka Linde",
+      "score": 1.0
+    },
+    {
+      "question": "Who founded Bramir Collective?",
+      "gold": "Sefi Pellin",
+      "answer": "Dagny Pellin",
+      "score": 0.5
+    },
+    {
+      "question": "How many people does Listraly Systems employ?",
+      "gold": "1,118",
+      "answer": "1,118",
+      "score": 1.0
+    },
+    {
+      "question": "What is Mortra Group best known for making?",
+      "gold": "wind turbines",
+      "answer": "wind turbines",
+      "score": 1.0
+    },
+    {
+      "question": "How many people does Kene Systems employ?",
+      "gold": "696",
+      "answer": "696",
+      "score": 1.0
+    },
+    {
+      "question": "Who founded Tralis Holdings?",
+      "gold": "Sefi Ostrem",
+      "answer": "Sefi Ostrem",
+      "score": 1.0
+    },
+    {
+      "question": "How many people does Ultorlis Holdings employ?",
+      "gold": "6,287",
+      "answer": "6,287",
+      "score": 1.0
+    }
+  ],
+  "llm_calls": 301,
+  "seconds": 48.441142559051514,
+  "pairs_tested": 15,
+  "backend": "hf"
+}

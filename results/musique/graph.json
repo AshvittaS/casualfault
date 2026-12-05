@@ -1,0 +1,99 @@
+{
+  "validation": {
+    "acyclic": true,
+    "missing_parents": 0,
+    "n_nodes": 10,
+    "n_causal_edges": 12,
+    "n_noncausal_edges": 0,
+    "sinks": [
+      "evaluator"
+    ],
+    "complete": true
+  },
+  "component_edges": [
+    {
+      "from": "configuration",
+      "to": "prompt",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "configuration",
+      "to": "llm",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "prompt",
+      "to": "llm",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "llm",
+      "to": "output_parser",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "chunker",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "retriever",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "chunker",
+      "to": "retriever",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "retriever",
+      "to": "reranker",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "reranker",
+      "to": "context_builder",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "context_builder",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "output_parser",
+      "to": "evaluator",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    }
+  ]
+}

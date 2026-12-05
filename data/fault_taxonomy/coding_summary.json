@@ -1,0 +1,51 @@
+{
+  "retrieval_top_k": {
+    "coded": 22,
+    "relevant": 14,
+    "bug_or_misconfig": 9,
+    "share_relevant": 0.6363636363636364,
+    "share_bug_misconfig_of_relevant": 0.6428571428571429
+  },
+  "chunking": {
+    "coded": 21,
+    "relevant": 18,
+    "bug_or_misconfig": 12,
+    "share_relevant": 0.8571428571428571,
+    "share_bug_misconfig_of_relevant": 0.6666666666666666
+  },
+  "reranker_order": {
+    "coded": 24,
+    "relevant": 21,
+    "bug_or_misconfig": 6,
+    "share_relevant": 0.875,
+    "share_bug_misconfig_of_relevant": 0.2857142857142857
+  },
+  "context_overflow": {
+    "coded": 27,
+    "relevant": 21,
+    "bug_or_misconfig": 16,
+    "share_relevant": 0.7777777777777778,
+    "share_bug_misconfig_of_relevant": 0.7619047619047619
+  },
+  "prompt_template": {
+    "coded": 23,
+    "relevant": 23,
+    "bug_or_misconfig": 10,
+    "share_relevant": 1.0,
+    "share_bug_misconfig_of_relevant": 0.43478260869565216
+  },
+  "output_parsing": {
+    "coded": 21,
+    "relevant": 21,
+    "bug_or_misconfig": 16,
+    "share_relevant": 1.0,
+    "share_bug_misconfig_of_relevant": 0.7619047619047619
+  },
+  "lost_in_middle": {
+    "coded": 2,
+    "relevant": 2,
+    "bug_or_misconfig": 0,
+    "share_relevant": 1.0,
+    "share_bug_misconfig_of_relevant": 0.0
+  }
+}

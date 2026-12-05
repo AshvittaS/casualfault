@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use CausalFault or CausalFault-Bench, please cite it as below."
+title: "CausalFault: Compounding and Inversion of Component Defects in LLM Applications Under Configuration Shifts"
+type: software
+authors:
+  - family-names: S
+    given-names: Ashvitta
+    affiliation: "Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu, India"
+  - family-names: A
+    given-names: Madhumitha
+    affiliation: "Bannari Amman Institute of Technology, Sathyamangalam, Tamil Nadu, India"
+repository-code: "https://github.com/AshvittaS/casualfault"
+version: 0.2.0
+date-released: 2026-12-04
+license: MIT
+keywords: [llm, rag, fault-injection, causal-inference, interaction-effects, software-testing]
+references:
+  - type: conference-paper
+    title: "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering"
+    authors:
+      - family-names: Yang
+        given-names: Zhilin
+      - name: "et al."
+    conference:
+      name: EMNLP 2018

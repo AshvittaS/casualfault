@@ -1,0 +1,330 @@
+[
+  {
+    "decision": "RELEASE",
+    "mean": 0.9729166666666667,
+    "lcb": 0.9566390351196277,
+    "ucb": 0.9891942982137056,
+    "reasons": [
+      "LCB 0.957 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C1",
+    "active_faults": [],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "ABSTAIN",
+    "mean": 0.7916666666666665,
+    "lcb": 0.7688866320550494,
+    "ucb": 0.8144467012782837,
+    "reasons": [
+      "CI [0.769, 0.814] straddles theta 0.8"
+    ],
+    "confidence": 0.27318916900085743,
+    "supporting_findings": [],
+    "config": "C1",
+    "active_faults": [
+      "postprocessor_transform"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 0.9208333333333333,
+    "lcb": 0.8928308540362517,
+    "ucb": 0.9488358126304148,
+    "reasons": [
+      "LCB 0.893 >= theta 0.8"
+    ],
+    "confidence": 0.9999999999939114,
+    "supporting_findings": [],
+    "config": "C1",
+    "active_faults": [
+      "retrieval_degradation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.40208333333333335,
+    "lcb": 0.35097530972195506,
+    "ucb": 0.45319135694471163,
+    "reasons": [
+      "UCB 0.453 < theta 0.8"
+    ],
+    "confidence": 2.100240367503081e-29,
+    "supporting_findings": [
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C1",
+        "verdict": "interaction_supported",
+        "I": -0.525,
+        "ci": [
+          -0.5870173965561629,
+          -0.4629826034438371
+        ],
+        "p_adj": 9.293101681494971e-41,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 240
+      }
+    ],
+    "config": "C1",
+    "active_faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "reproducibility": 0.9583333333333334
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 0.9604166666666667,
+    "lcb": 0.9410700106065217,
+    "ucb": 0.9797633227268117,
+    "reasons": [
+      "LCB 0.941 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C2",
+    "active_faults": [],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "ABSTAIN",
+    "mean": 0.7791666666666666,
+    "lcb": 0.7540265588408871,
+    "ucb": 0.804306774492446,
+    "reasons": [
+      "CI [0.754, 0.804] straddles theta 0.8"
+    ],
+    "confidence": 0.08623963283928882,
+    "supporting_findings": [],
+    "config": "C2",
+    "active_faults": [
+      "postprocessor_transform"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 0.9375,
+    "lcb": 0.9125814649628509,
+    "ucb": 0.9624185350371491,
+    "reasons": [
+      "LCB 0.913 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C2",
+    "active_faults": [
+      "retrieval_degradation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.4,
+    "lcb": 0.34882178266839575,
+    "ucb": 0.4511782173316043,
+    "reasons": [
+      "UCB 0.451 < theta 0.8"
+    ],
+    "confidence": 1.437397504154894e-29,
+    "supporting_findings": [
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C2",
+        "verdict": "interaction_supported",
+        "I": -0.5541666666666667,
+        "ci": [
+          -0.6183002054580018,
+          -0.4900331278753316
+        ],
+        "p_adj": 6.428759181963115e-42,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 240
+      }
+    ],
+    "config": "C2",
+    "active_faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 0.91875,
+    "lcb": 0.8914612766860627,
+    "ucb": 0.9460387233139372,
+    "reasons": [
+      "LCB 0.891 >= theta 0.8"
+    ],
+    "confidence": 0.9999999999957607,
+    "supporting_findings": [],
+    "config": "C4",
+    "active_faults": [],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.7222222222222221,
+    "lcb": 0.6881860729614189,
+    "ucb": 0.7562583714830253,
+    "reasons": [
+      "UCB 0.756 < theta 0.8"
+    ],
+    "confidence": 0.000101584785251065,
+    "supporting_findings": [],
+    "config": "C4",
+    "active_faults": [
+      "postprocessor_transform"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "ABSTAIN",
+    "mean": 0.78125,
+    "lcb": 0.7377726304057789,
+    "ucb": 0.8247273695942211,
+    "reasons": [
+      "CI [0.738, 0.825] straddles theta 0.8"
+    ],
+    "confidence": 0.23854314954134365,
+    "supporting_findings": [],
+    "config": "C4",
+    "active_faults": [
+      "retrieval_degradation"
+    ],
+    "reproducibility": 0.9583333333333334
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.39375,
+    "lcb": 0.3428322258975672,
+    "ucb": 0.4446677741024328,
+    "reasons": [
+      "UCB 0.445 < theta 0.8"
+    ],
+    "confidence": 1.833771549977701e-30,
+    "supporting_findings": [
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C4",
+        "verdict": "interaction_supported",
+        "I": -0.3958333333333333,
+        "ci": [
+          -0.4576025090089085,
+          -0.33406415765775815
+        ],
+        "p_adj": 3.714514615473282e-27,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 240
+      }
+    ],
+    "config": "C4",
+    "active_faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 1.0,
+    "lcb": 1.0,
+    "ucb": 1.0,
+    "reasons": [
+      "LCB 1.000 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C3",
+    "active_faults": [],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "ABSTAIN",
+    "mean": 0.8111111111111111,
+    "lcb": 0.7934682667454822,
+    "ucb": 0.82875395547674,
+    "reasons": [
+      "CI [0.793, 0.829] straddles theta 0.8"
+    ],
+    "confidence": 0.8502876314218997,
+    "supporting_findings": [],
+    "config": "C3",
+    "active_faults": [
+      "postprocessor_transform"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 0.9875,
+    "lcb": 0.975633065799424,
+    "ucb": 0.9993669342005761,
+    "reasons": [
+      "LCB 0.976 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C3",
+    "active_faults": [
+      "retrieval_degradation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.4125,
+    "lcb": 0.36106121417069637,
+    "ucb": 0.4639387858293036,
+    "reasons": [
+      "UCB 0.464 < theta 0.8"
+    ],
+    "confidence": 5.045818555148405e-28,
+    "supporting_findings": [
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C3",
+        "verdict": "interaction_supported",
+        "I": -0.575,
+        "ci": [
+          -0.6366344005897928,
+          -0.5133655994102071
+        ],
+        "p_adj": 1.9224667940252433e-46,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 240
+      }
+    ],
+    "config": "C3",
+    "active_faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "reproducibility": 1.0
+  }
+]

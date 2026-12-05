@@ -1,0 +1,120 @@
+{
+  "validation": {
+    "acyclic": true,
+    "missing_parents": 0,
+    "n_nodes": 10,
+    "n_causal_edges": 14,
+    "n_noncausal_edges": 1,
+    "sinks": [
+      "evaluator"
+    ],
+    "complete": true
+  },
+  "component_edges": [
+    {
+      "from": "configuration",
+      "to": "retriever",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "configuration",
+      "to": "context_builder",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "configuration",
+      "to": "prompt",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "configuration",
+      "to": "llm",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "retriever",
+      "to": "context_builder",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "context_builder",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "prompt",
+      "to": "llm",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "llm",
+      "to": "postprocessor",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "retriever",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "memory",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "evaluator",
+      "kind": "temporal",
+      "causal": false,
+      "count": 1
+    },
+    {
+      "from": "memory",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "postprocessor",
+      "to": "guardrail",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "guardrail",
+      "to": "evaluator",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    }
+  ]
+}

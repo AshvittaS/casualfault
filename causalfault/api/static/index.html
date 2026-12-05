@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CausalFault</title>
+<meta name="description" content="Find the LLM-app failures that per-component evaluation misses: harmless defects that compound.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Cpath d='M7 22 L13 10 L19 22 L25 10' stroke='%23f97362' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="logo" aria-hidden="true">
+    <svg viewBox="0 0 32 32" width="26" height="26"><rect width="32" height="32" rx="8" class="logo-bg"/><path d="M7 22 L13 10 L19 22 L25 10" class="logo-mark"/></svg>
+  </span>Causal<span class="brand-dim">Fault</span></a>
+  <nav id="nav">
+    <a href="#/" data-route="home">Product</a>
+    <a href="#/evaluate" data-route="evaluate">Evaluate a model</a>
+    <a href="#/playground" data-route="playground">Playground</a>
+    <a href="#/results" data-route="results">Results</a>
+    <a href="#/dataset" data-route="dataset">Dataset</a>
+    <a href="#/docs" data-route="docs">Docs</a>
+  </nav>
+  <button id="theme" class="icon-btn" aria-label="Toggle colour theme" title="Toggle theme"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  CausalFault · research prototype · every causal claim is backed by an intervention experiment ·
+  <a href="/docs" target="_blank" rel="noopener">API reference</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+[
+  {
+    "id": "repair::C1::context_truncation+guardrail_false_positive+postprocessor_transform+prompt_conflict",
+    "type": "repair_restores_quality",
+    "config": "C1",
+    "faults_present": [
+      "retrieval_degradation",
+      "context_truncation",
+      "prompt_conflict",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "repair": [
+      "context_truncation",
+      "prompt_conflict",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "assert": "LCB(E[Y]) >= 0.8",
+    "verified_lcb": 1.0
+  },
+  {
+    "id": "interaction::C1::retrieval_degradationxcontext_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "C1",
+    "faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "query_ids": [
+      "q0000",
+      "q0023",
+      "q0048",
+      "q0026",
+      "q0027",
+      "q0028",
+      "q0058",
+      "q0047",
+      "q0031",
+      "q0043",
+      "q0032",
+      "q0035",
+      "q0036",
+      "q0037",
+      "q0038",
+      "q0039",
+      "q0040",
+      "q0045",
+      "q0042",
+      "q0034"
+    ],
+    "observed_I": -0.6333333333333333,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "interaction::C1::prompt_conflictxmemory_contamination",
+    "type": "no_super_additive_degradation",
+    "config": "C1",
+    "faults": [
+      "prompt_conflict",
+      "memory_contamination"
+    ],
+    "query_ids": [
+      "q0000",
+      "q0047",
+      "q0043",
+      "q0037",
+      "q0027",
+      "q0022",
+      "q0052",
+      "q0023",
+      "q0058",
+      "q0054",
+      "q0055",
+      "q0030",
+      "q0003",
+      "q0031",
+      "q0001",
+      "q0007",
+      "q0032",
+      "q0036",
+      "q0038",
+      "q0039"
+    ],
+    "observed_I": -0.2833333333333333,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "repair::C2::context_truncation+guardrail_false_positive+postprocessor_transform+prompt_conflict",
+    "type": "repair_restores_quality",
+    "config": "C2",
+    "faults_present": [
+      "retrieval_degradation",
+      "context_truncation",
+      "prompt_conflict",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "repair": [
+      "context_truncation",
+      "prompt_conflict",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "assert": "LCB(E[Y]) >= 0.8",
+    "verified_lcb": 1.0
+  },
+  {
+    "id": "interaction::C2::retrieval_degradationxcontext_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "C2",
+    "faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "query_ids": [
+      "q0000",
+      "q0023",
+      "q0048",
+      "q0026",
+      "q0027",
+      "q0028",
+      "q0058",
+      "q0047",
+      "q0031",
+      "q0043",
+      "q0032",
+      "q0035",
+      "q0036",
+      "q0037",
+      "q0038",
+      "q0039",
+      "q0040",
+      "q0045",
+      "q0042",
+      "q0034"
+    ],
+    "observed_I": -0.6333333333333333,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "interaction::C2::prompt_conflictxmemory_contamination",
+    "type": "no_super_additive_degradation",
+    "config": "C2",
+    "faults": [
+      "prompt_conflict",
+      "memory_contamination"
+    ],
+    "query_ids": [
+      "q0000",
+      "q0047",
+      "q0043",
+      "q0037",
+      "q0027",
+      "q0022",
+      "q0052",
+      "q0023",
+      "q0058",
+      "q0054",
+      "q0055",
+      "q0030",
+      "q0003",
+      "q0031",
+      "q0001",
+      "q0007",
+      "q0032",
+      "q0036",
+      "q0038",
+      "q0039"
+    ],
+    "observed_I": -0.2833333333333333,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  }
+]

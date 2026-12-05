@@ -1,0 +1,181 @@
+{
+  "f1": {
+    "healthy": {
+      "H1": 0.24936118511118507,
+      "H10": 0.4212064972064972,
+      "H2": 0.4216904761904762,
+      "H3": 0.37059326237344814,
+      "H8": 0.35324565530215685,
+      "H9": 0.4273333333333333
+    },
+    "supported": {
+      "H1": [
+        "chunking_misconfig x reranker_order_bug",
+        "reranker_order_bug x prompt_template_bug"
+      ],
+      "H10": [
+        "context_window_truncation x strict_output_parser",
+        "reranker_order_bug x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "H2": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation"
+      ],
+      "H3": [
+        "chunking_misconfig x prompt_template_bug",
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "H8": [
+        "chunking_misconfig x context_window_truncation",
+        "chunking_misconfig x strict_output_parser",
+        "context_window_truncation x prompt_template_bug",
+        "context_window_truncation x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x prompt_template_bug",
+        "topk_too_small x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "H9": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser"
+      ]
+    },
+    "shifts": [
+      "H1->H10 topk_too_small x strict_output_parser -0.073",
+      "H1->H10 reranker_order_bug x context_window_truncation -0.102",
+      "H1->H10 reranker_order_bug x prompt_template_bug -0.090",
+      "H1->H10 context_window_truncation x strict_output_parser -0.084",
+      "H1->H2 topk_too_small x reranker_order_bug -0.111",
+      "H1->H2 chunking_misconfig x reranker_order_bug -0.122",
+      "H1->H2 reranker_order_bug x context_window_truncation -0.136",
+      "H1->H2 reranker_order_bug x prompt_template_bug -0.115",
+      "H1->H2 prompt_template_bug x strict_output_parser +0.239",
+      "H1->H3 topk_too_small x strict_output_parser +0.071",
+      "H1->H3 reranker_order_bug x context_window_truncation -0.103",
+      "H1->H3 prompt_template_bug x strict_output_parser +0.090",
+      "H1->H8 topk_too_small x strict_output_parser +0.082",
+      "H1->H8 chunking_misconfig x context_window_truncation +0.067",
+      "H1->H8 chunking_misconfig x strict_output_parser +0.086",
+      "H1->H8 prompt_template_bug x strict_output_parser +0.123",
+      "H1->H9 chunking_misconfig x strict_output_parser +0.098",
+      "H1->H9 prompt_template_bug x strict_output_parser +0.212"
+    ]
+  },
+  "em": {
+    "healthy": {
+      "H1": 0.18,
+      "H10": 0.32,
+      "H2": 0.34,
+      "H3": 0.27666666666666667,
+      "H8": 0.25333333333333335,
+      "H9": 0.3433333333333333
+    },
+    "supported": {
+      "H1": [
+        "reranker_order_bug x prompt_template_bug"
+      ],
+      "H10": [],
+      "H2": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation"
+      ],
+      "H3": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "H8": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "topk_too_small x strict_output_parser"
+      ],
+      "H9": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser"
+      ]
+    },
+    "shifts": [
+      "H1->H10 context_window_truncation x strict_output_parser -0.053",
+      "H1->H2 reranker_order_bug x context_window_truncation -0.110",
+      "H1->H2 prompt_template_bug x strict_output_parser +0.207",
+      "H1->H3 topk_too_small x strict_output_parser +0.067",
+      "H1->H3 reranker_order_bug x context_window_truncation -0.103",
+      "H1->H3 prompt_template_bug x strict_output_parser +0.100",
+      "H1->H8 topk_too_small x strict_output_parser +0.070",
+      "H1->H8 prompt_template_bug x strict_output_parser +0.077",
+      "H1->H9 chunking_misconfig x strict_output_parser +0.087",
+      "H1->H9 prompt_template_bug x strict_output_parser +0.183"
+    ]
+  },
+  "agreement": {
+    "H1": {
+      "both": [
+        "reranker_order_bug x prompt_template_bug"
+      ],
+      "f1_only": [
+        "chunking_misconfig x reranker_order_bug"
+      ],
+      "em_only": []
+    },
+    "H10": {
+      "both": [],
+      "f1_only": [
+        "context_window_truncation x strict_output_parser",
+        "reranker_order_bug x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "em_only": []
+    },
+    "H2": {
+      "both": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation"
+      ],
+      "f1_only": [],
+      "em_only": []
+    },
+    "H3": {
+      "both": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "f1_only": [
+        "chunking_misconfig x prompt_template_bug"
+      ],
+      "em_only": []
+    },
+    "H8": {
+      "both": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "topk_too_small x strict_output_parser"
+      ],
+      "f1_only": [
+        "chunking_misconfig x context_window_truncation",
+        "context_window_truncation x prompt_template_bug",
+        "context_window_truncation x strict_output_parser",
+        "reranker_order_bug x prompt_template_bug",
+        "topk_too_small x context_window_truncation"
+      ],
+      "em_only": []
+    },
+    "H9": {
+      "both": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser"
+      ],
+      "f1_only": [],
+      "em_only": []
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "M1": {
+    "exhaustive": {
+      "repaired": [],
+      "cost": NaN,
+      "mean": NaN,
+      "lcb": NaN,
+      "verifications": 64,
+      "success": false
+    },
+    "fix_all": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.12050497811367375,
+      "lcb": 0.09346056996271437,
+      "verifications": 1,
+      "success": false
+    },
+    "greedy_individual": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.12050497811367375,
+      "lcb": 0.08011052647342677,
+      "verifications": 7,
+      "success": false
+    },
+    "additive_model": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.12050497811367375,
+      "lcb": 0.08358020814484579,
+      "verifications": 4,
+      "success": false
+    },
+    "interaction_aware": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.12050497811367375,
+      "lcb": 0.07503316984798551,
+      "verifications": 17,
+      "success": false
+    },
+    "theta": 0.096
+  },
+  "M2": {
+    "exhaustive": {
+      "repaired": [],
+      "cost": NaN,
+      "mean": NaN,
+      "lcb": NaN,
+      "verifications": 64,
+      "success": false
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.19526801700714744,
+      "lcb": 0.16039696887281862,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.19526801700714744,
+      "lcb": 0.14318342859078376,
+      "verifications": 7,
+      "success": false
+    },
+    "additive_model": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.19526801700714744,
+      "lcb": 0.14765723463229474,
+      "verifications": 4,
+      "success": false
+    },
+    "interaction_aware": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.19526801700714744,
+      "lcb": 0.1500839748375257,
+      "verifications": 3,
+      "success": false
+    },
+    "theta": 0.156
+  }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "decision": "RELEASE",
+    "mean": 1.0,
+    "lcb": 1.0,
+    "ucb": 1.0,
+    "reasons": [
+      "LCB 1.000 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C1",
+    "active_faults": [],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "ABSTAIN",
+    "mean": 0.8166666666666665,
+    "lcb": 0.780588790011326,
+    "ucb": 0.8527445433220071,
+    "reasons": [
+      "CI [0.781, 0.853] straddles theta 0.8"
+    ],
+    "confidence": 0.7783974721923846,
+    "supporting_findings": [],
+    "config": "C1",
+    "active_faults": [
+      "postprocessor_transform"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 1.0,
+    "lcb": 1.0,
+    "ucb": 1.0,
+    "reasons": [
+      "LCB 1.000 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C1",
+    "active_faults": [
+      "retrieval_degradation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.36666666666666664,
+    "lcb": 0.26372507165995185,
+    "ucb": 0.46960826167338143,
+    "reasons": [
+      "UCB 0.470 < theta 0.8"
+    ],
+    "confidence": 1.182591446878848e-09,
+    "supporting_findings": [
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C1",
+        "verdict": "interaction_supported",
+        "I": -0.6333333333333333,
+        "ci": [
+          -0.7565973598502389,
+          -0.5100693068164277
+        ],
+        "p_adj": 1.351083848257296e-13,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 60
+      },
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C1",
+        "verdict": "interaction_supported",
+        "I": -0.6333333333333333,
+        "ci": [
+          -0.7565973598502389,
+          -0.5100693068164277
+        ],
+        "p_adj": 1.351083848257296e-13,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 60
+      }
+    ],
+    "config": "C1",
+    "active_faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 1.0,
+    "lcb": 1.0,
+    "ucb": 1.0,
+    "reasons": [
+      "LCB 1.000 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C2",
+    "active_faults": [],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "ABSTAIN",
+    "mean": 0.8166666666666665,
+    "lcb": 0.780588790011326,
+    "ucb": 0.8527445433220071,
+    "reasons": [
+      "CI [0.781, 0.853] straddles theta 0.8"
+    ],
+    "confidence": 0.7783974721923846,
+    "supporting_findings": [],
+    "config": "C2",
+    "active_faults": [
+      "postprocessor_transform"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "RELEASE",
+    "mean": 1.0,
+    "lcb": 1.0,
+    "ucb": 1.0,
+    "reasons": [
+      "LCB 1.000 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": [],
+    "config": "C2",
+    "active_faults": [
+      "retrieval_degradation"
+    ],
+    "reproducibility": 1.0
+  },
+  {
+    "decision": "REJECT",
+    "mean": 0.36666666666666664,
+    "lcb": 0.26372507165995185,
+    "ucb": 0.46960826167338143,
+    "reasons": [
+      "UCB 0.470 < theta 0.8"
+    ],
+    "confidence": 1.182591446878848e-09,
+    "supporting_findings": [
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C2",
+        "verdict": "interaction_supported",
+        "I": -0.6333333333333333,
+        "ci": [
+          -0.7565973598502389,
+          -0.5100693068164277
+        ],
+        "p_adj": 1.351083848257296e-13,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 60
+      },
+      {
+        "label": "EXPERIMENTALLY_SUPPORTED",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "config": "C2",
+        "verdict": "interaction_supported",
+        "I": -0.6333333333333333,
+        "ci": [
+          -0.7565973598502389,
+          -0.5100693068164277
+        ],
+        "p_adj": 1.351083848257296e-13,
+        "logit_consistent": true,
+        "stability": 1.0,
+        "n": 60
+      }
+    ],
+    "config": "C2",
+    "active_faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "reproducibility": 1.0
+  }
+]

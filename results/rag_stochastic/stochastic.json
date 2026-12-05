@@ -1,0 +1,103 @@
+{
+  "temperature": 0.7,
+  "I_mean": -0.5085648148148149,
+  "I_sd_across_seeds": 0.025631805530093074,
+  "rows": [
+    {
+      "seed": "S0",
+      "I": -0.5361111111111111,
+      "ci": [
+        -0.6041695550468664,
+        -0.46805266717535576
+      ],
+      "verdict": "interaction_supported",
+      "healthy_mean": 0.9229166666666667,
+      "decisions": {
+        "healthy": {
+          "decision": "ABSTAIN",
+          "mean": 0.9229166666666667,
+          "lcb": 0.8959271668525407,
+          "ucb": 0.9499061664807927,
+          "reproducibility": 0.7916666666666666,
+          "reasons": [
+            "replay reproducibility 0.79 < 0.8"
+          ]
+        },
+        "both_faults": {
+          "decision": "REJECT",
+          "mean": 0.4041666666666667,
+          "lcb": 0.3528975826252586,
+          "ucb": 0.45543575070807474,
+          "reproducibility": 0.9166666666666666,
+          "reasons": [
+            "UCB 0.455 < theta 0.8"
+          ]
+        }
+      }
+    },
+    {
+      "seed": "S1",
+      "I": -0.5041666666666667,
+      "ci": [
+        -0.5729818689147348,
+        -0.4353514644185985
+      ],
+      "verdict": "interaction_supported",
+      "healthy_mean": 0.9458333333333333,
+      "decisions": {
+        "healthy": {
+          "decision": "RELEASE",
+          "mean": 0.9458333333333333,
+          "lcb": 0.9226610679998679,
+          "ucb": 0.9690055986667987,
+          "reproducibility": 0.875,
+          "reasons": [
+            "LCB 0.923 >= theta 0.8"
+          ]
+        },
+        "both_faults": {
+          "decision": "ABSTAIN",
+          "mean": 0.40208333333333335,
+          "lcb": 0.35097530972195506,
+          "ucb": 0.45319135694471163,
+          "reproducibility": 0.7916666666666666,
+          "reasons": [
+            "replay reproducibility 0.79 < 0.8"
+          ]
+        }
+      }
+    },
+    {
+      "seed": "S2",
+      "I": -0.48541666666666666,
+      "ci": [
+        -0.5513207444416125,
+        -0.41951258889172083
+      ],
+      "verdict": "interaction_supported",
+      "healthy_mean": 0.96875,
+      "decisions": {
+        "healthy": {
+          "decision": "RELEASE",
+          "mean": 0.96875,
+          "lcb": 0.9511510241516371,
+          "ucb": 0.9863489758483629,
+          "reproducibility": 0.875,
+          "reasons": [
+            "LCB 0.951 >= theta 0.8"
+          ]
+        },
+        "both_faults": {
+          "decision": "REJECT",
+          "mean": 0.38333333333333336,
+          "lcb": 0.33255920178102527,
+          "ucb": 0.43410746488564145,
+          "reproducibility": 0.875,
+          "reasons": [
+            "UCB 0.434 < theta 0.8"
+          ]
+        }
+      }
+    }
+  ]
+}

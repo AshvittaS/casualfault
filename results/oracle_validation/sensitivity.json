@@ -1,0 +1,181 @@
+{
+  "soft": {
+    "baseline": {
+      "C1": 0.9729166666666667,
+      "C2": 0.9604166666666667,
+      "C3": 1.0,
+      "C4": 0.91875
+    },
+    "supported": {
+      "C1": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "C2": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "C3": [
+        "context_truncation x memory_contamination",
+        "memory_contamination x guardrail_false_positive",
+        "retrieval_degradation x context_truncation"
+      ],
+      "C4": [
+        "retrieval_degradation x context_truncation",
+        "retrieval_degradation x postprocessor_transform"
+      ]
+    },
+    "main_pair_I": {
+      "C1": [
+        -0.525,
+        -0.5870173965561629,
+        -0.4629826034438371
+      ],
+      "C2": [
+        -0.5541666666666667,
+        -0.6183002054580018,
+        -0.4900331278753316
+      ],
+      "C3": [
+        -0.575,
+        -0.6366344005897928,
+        -0.5133655994102071
+      ],
+      "C4": [
+        -0.3958333333333333,
+        -0.4576025090089085,
+        -0.33406415765775815
+      ]
+    },
+    "shifts": [
+      {
+        "from": "C1",
+        "to": "C4",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "delta": 0.12916666666666668,
+        "ci": [
+          0.0833735761055201,
+          0.17495975722781326
+        ]
+      },
+      {
+        "from": "C1",
+        "to": "C4",
+        "pair": [
+          "retrieval_degradation",
+          "postprocessor_transform"
+        ],
+        "delta": -0.07291666666666667,
+        "ci": [
+          -0.10821663204256868,
+          -0.037616701290764665
+        ]
+      }
+    ]
+  },
+  "strict": {
+    "baseline": {
+      "C1": 0.9666666666666667,
+      "C2": 0.95,
+      "C3": 1.0,
+      "C4": 0.9
+    },
+    "supported": {
+      "C1": [
+        "memory_contamination x postprocessor_transform",
+        "retrieval_degradation x context_truncation"
+      ],
+      "C2": [
+        "memory_contamination x postprocessor_transform",
+        "retrieval_degradation x context_truncation"
+      ],
+      "C3": [
+        "context_truncation x memory_contamination",
+        "memory_contamination x guardrail_false_positive",
+        "memory_contamination x postprocessor_transform",
+        "retrieval_degradation x context_truncation"
+      ],
+      "C4": [
+        "memory_contamination x postprocessor_transform",
+        "retrieval_degradation x context_truncation"
+      ]
+    },
+    "main_pair_I": {
+      "C1": [
+        -0.5416666666666666,
+        -0.6051574513110987,
+        -0.4781758820222346
+      ],
+      "C2": [
+        -0.5708333333333333,
+        -0.6370430662895664,
+        -0.5046236003771002
+      ],
+      "C3": [
+        -0.5958333333333333,
+        -0.6583645043020804,
+        -0.5333021623645863
+      ],
+      "C4": [
+        -0.4125,
+        -0.4762986125034261,
+        -0.34870138749657387
+      ]
+    },
+    "shifts": [
+      {
+        "from": "C1",
+        "to": "C3",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "delta": -0.05416666666666667,
+        "ci": [
+          -0.08934898016211525,
+          -0.01898435317121809
+        ]
+      },
+      {
+        "from": "C1",
+        "to": "C4",
+        "pair": [
+          "retrieval_degradation",
+          "context_truncation"
+        ],
+        "delta": 0.12916666666666668,
+        "ci": [
+          0.08191927400570198,
+          0.17641405932763138
+        ]
+      },
+      {
+        "from": "C1",
+        "to": "C4",
+        "pair": [
+          "retrieval_degradation",
+          "postprocessor_transform"
+        ],
+        "delta": -0.075,
+        "ci": [
+          -0.11583727533399413,
+          -0.034162724666005874
+        ]
+      },
+      {
+        "from": "C1",
+        "to": "C4",
+        "pair": [
+          "memory_contamination",
+          "postprocessor_transform"
+        ],
+        "delta": -0.05416666666666667,
+        "ci": [
+          -0.08300879336595847,
+          -0.025324539967374868
+        ]
+      }
+    ]
+  }
+}

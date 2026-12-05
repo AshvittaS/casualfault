@@ -1,0 +1,424 @@
+{
+  "retrieved_at": "2026-11-19T16:58:17.986531+00:00",
+  "repos": [
+    "langchain-ai/langchain",
+    "run-llama/llama_index",
+    "deepset-ai/haystack"
+  ],
+  "method": "GitHub issue search API; issues (not PRs) whose title matches the query",
+  "classes": {
+    "retrieval_top_k": {
+      "fault": "F1 top-k too small / ignored",
+      "query": "top_k in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 5,
+          "examples": [
+            {
+              "title": "ChatAnthropic forwards temperature/top_p/top_k to models that reject them (claude-opus-5 and newer) despite profiles carrying the support flag",
+              "url": "https://github.com/langchain-ai/langchain/issues/39688",
+              "comments": 5
+            },
+            {
+              "title": "[langchain-anthropic] ChatAnthropic forwards deprecated top_k to Claude Opus 5, causing HTTP 400",
+              "url": "https://github.com/langchain-ai/langchain/issues/40721",
+              "comments": 4
+            },
+            {
+              "title": "`top_k` and `filter` parameters don't work in `AzureAISearchRetriever`",
+              "url": "https://github.com/langchain-ai/langchain/issues/30369",
+              "comments": 4
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 7,
+          "examples": [
+            {
+              "title": "[Question]: top_k and context windows vs. Refinement process ",
+              "url": "https://github.com/run-llama/llama_index/issues/10540",
+              "comments": 9
+            },
+            {
+              "title": "Where do I define top_k documents to be returned by similarity search over vectorstore?",
+              "url": "https://github.com/run-llama/llama_index/issues/905",
+              "comments": 8
+            },
+            {
+              "title": "[Bug]: While using hybrid retriever with Elastic Search not able to retrieve for top_k>10",
+              "url": "https://github.com/run-llama/llama_index/issues/8635",
+              "comments": 5
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 20,
+          "examples": [
+            {
+              "title": "Add top_k parameter to ChatMessageRetriever",
+              "url": "https://github.com/deepset-ai/haystack/issues/8258",
+              "comments": 9
+            },
+            {
+              "title": "`top_k` in `ElasticsearchFilterOnlyRetriever` has no effect when using `ElasticsearchDocumentStore`",
+              "url": "https://github.com/deepset-ai/haystack/issues/2139",
+              "comments": 7
+            },
+            {
+              "title": "Bug with top_k argument?",
+              "url": "https://github.com/deepset-ai/haystack/issues/558",
+              "comments": 6
+            }
+          ]
+        }
+      },
+      "total": 32
+    },
+    "chunking": {
+      "fault": "F2 chunk size / overlap",
+      "query": "\"chunk_overlap\" OR \"chunk size\" OR \"text splitter\" in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 42,
+          "examples": [
+            {
+              "title": "Intuition for selecting optimal chunk_size and chunk_overlap for RecursiveCharacterTextSplitter",
+              "url": "https://github.com/langchain-ai/langchain/issues/2026",
+              "comments": 13
+            },
+            {
+              "title": "CharacterTextSplitter doesn't break down text into specified chunk sizes",
+              "url": "https://github.com/langchain-ai/langchain/issues/10410",
+              "comments": 8
+            },
+            {
+              "title": "Azure OpenAIEmbeddings(chunk_size=1) is changing the API version of the openai",
+              "url": "https://github.com/langchain-ai/langchain/issues/4352",
+              "comments": 8
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 42,
+          "examples": [
+            {
+              "title": "How to fixed \"ValueError: A single term is larger than the allowed chunk size.\"",
+              "url": "https://github.com/run-llama/llama_index/issues/453",
+              "comments": 32
+            },
+            {
+              "title": "ValueError: Got a larger chunk overlap (20) than chunk size (-130.0), should be smaller.",
+              "url": "https://github.com/run-llama/llama_index/issues/904",
+              "comments": 22
+            },
+            {
+              "title": "Chunk size sometimes exceeds max model size",
+              "url": "https://github.com/run-llama/llama_index/issues/294",
+              "comments": 15
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 1,
+          "examples": [
+            {
+              "title": "Document splitter does not split text when using split_by='function'",
+              "url": "https://github.com/deepset-ai/haystack/issues/8490",
+              "comments": 2
+            }
+          ]
+        }
+      },
+      "total": 85
+    },
+    "reranker_order": {
+      "fault": "F3 reranker / ordering",
+      "query": "rerank OR reranker in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 17,
+          "examples": [
+            {
+              "title": "how to use reranker model with langchain in retrievalQA case?",
+              "url": "https://github.com/langchain-ai/langchain/issues/13076",
+              "comments": 21
+            },
+            {
+              "title": "load_qa_chain with map_rerank by local huggingface model ",
+              "url": "https://github.com/langchain-ai/langchain/issues/3970",
+              "comments": 12
+            },
+            {
+              "title": "feat(openrouter): implement missing Rerank component for existing partner package",
+              "url": "https://github.com/langchain-ai/langchain/issues/38950",
+              "comments": 6
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 46,
+          "examples": [
+            {
+              "title": "[Bug]: Reranking throws validation error for LLMRerank llm value is not a valid dict (type=type_error.dict)",
+              "url": "https://github.com/run-llama/llama_index/issues/16807",
+              "comments": 9
+            },
+            {
+              "title": "[Bug]: Nvidia NIM Reranker HTTPError: 400 Client Error",
+              "url": "https://github.com/run-llama/llama_index/issues/15273",
+              "comments": 9
+            },
+            {
+              "title": "[Bug]: Google reranker does not work in production",
+              "url": "https://github.com/run-llama/llama_index/issues/21150",
+              "comments": 8
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 4,
+          "examples": [
+            {
+              "title": "Add a ranker component that uses an LLM to rerank documents",
+              "url": "https://github.com/deepset-ai/haystack/issues/8540",
+              "comments": 9
+            },
+            {
+              "title": "Support mixedbread-ai/mxbai-rerank-base-v2 for reranking",
+              "url": "https://github.com/deepset-ai/haystack/issues/9082",
+              "comments": 6
+            },
+            {
+              "title": "Add ONNX/OpenVINO support for local reranker models",
+              "url": "https://github.com/deepset-ai/haystack/issues/9376",
+              "comments": 2
+            }
+          ]
+        }
+      },
+      "total": 67
+    },
+    "context_overflow": {
+      "fault": "F4 context-window truncation",
+      "query": "\"context length\" OR \"context window\" OR \"token limit\" in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 66,
+          "examples": [
+            {
+              "title": "RetrievalQAWithSourcesChain causing openai.error.InvalidRequestError: This model's maximum context length is 4097 tokens",
+              "url": "https://github.com/langchain-ai/langchain/issues/2133",
+              "comments": 33
+            },
+            {
+              "title": "model's maximum context length",
+              "url": "https://github.com/langchain-ai/langchain/issues/1349",
+              "comments": 31
+            },
+            {
+              "title": "Issue: Token Limit Exceeded Error in SQL Database Agent",
+              "url": "https://github.com/langchain-ai/langchain/issues/4293",
+              "comments": 19
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 43,
+          "examples": [
+            {
+              "title": "OpenAI API \"maximum context length\" errors",
+              "url": "https://github.com/run-llama/llama_index/issues/253",
+              "comments": 12
+            },
+            {
+              "title": "[Bug]: PromptHelper not adjusting Context window",
+              "url": "https://github.com/run-llama/llama_index/issues/11416",
+              "comments": 10
+            },
+            {
+              "title": "AttributeError: 'NoneType' object has no attribute 'context_window'",
+              "url": "https://github.com/run-llama/llama_index/issues/12164",
+              "comments": 9
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 8,
+          "examples": [
+            {
+              "title": "Token Limit in Embedding Calculation doesn't correspond to newest OpenAI limits",
+              "url": "https://github.com/deepset-ai/haystack/issues/5184",
+              "comments": 9
+            },
+            {
+              "title": "Revisit token limit for HuggingFace models",
+              "url": "https://github.com/deepset-ai/haystack/issues/4388",
+              "comments": 6
+            },
+            {
+              "title": "Haystack predicted answer & answer's context length is very less and not showing full answers",
+              "url": "https://github.com/deepset-ai/haystack/issues/2688",
+              "comments": 6
+            }
+          ]
+        }
+      },
+      "total": 117
+    },
+    "prompt_template": {
+      "fault": "F5 prompt template",
+      "query": "\"prompt template\" in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 49,
+          "examples": [
+            {
+              "title": "Error when overriding default prompt template of ConversationChain ",
+              "url": "https://github.com/langchain-ai/langchain/issues/1800",
+              "comments": 29
+            },
+            {
+              "title": "Issue: How to use custom prompt template with retrievalqa chain",
+              "url": "https://github.com/langchain-ai/langchain/issues/11014",
+              "comments": 12
+            },
+            {
+              "title": "Prompt templates silently misrender or reject non-`dict` `Mapping` inputs (`ChainMap`, `MappingProxyType`, `UserDict`)",
+              "url": "https://github.com/langchain-ai/langchain/issues/39743",
+              "comments": 9
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 12,
+          "examples": [
+            {
+              "title": "how to use custom prompt template?",
+              "url": "https://github.com/run-llama/llama_index/issues/797",
+              "comments": 14
+            },
+            {
+              "title": "Request: allow multiple Langchain prompt template keys",
+              "url": "https://github.com/run-llama/llama_index/issues/346",
+              "comments": 10
+            },
+            {
+              "title": "[Bug]: ReacAgent System Prompt Template doesn't work good with some LLMs",
+              "url": "https://github.com/run-llama/llama_index/issues/13726",
+              "comments": 6
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 3,
+          "examples": [
+            {
+              "title": "feat: Consistently use default_prompt_template across Agent, ConversationalAgent, Memory",
+              "url": "https://github.com/deepset-ai/haystack/issues/5010",
+              "comments": 2
+            },
+            {
+              "title": "OpenAIAnswerGenerator not working with custom prompt_template",
+              "url": "https://github.com/deepset-ai/haystack/issues/4211",
+              "comments": 2
+            },
+            {
+              "title": "bug: PromptNode.run() requires the optional argument `prompt_template` or `output_variable` ",
+              "url": "https://github.com/deepset-ai/haystack/issues/4924",
+              "comments": 1
+            }
+          ]
+        }
+      },
+      "total": 64
+    },
+    "output_parsing": {
+      "fault": "F6 output parser",
+      "query": "\"OutputParserException\" OR \"output parser\" in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 65,
+          "examples": [
+            {
+              "title": "Doesn't honour pydantic model field datatype and randomly throws `langchain_core.exceptions.OutputParserException`",
+              "url": "https://github.com/langchain-ai/langchain/issues/36603",
+              "comments": 29
+            },
+            {
+              "title": "Invalid Output Parser Format for \"Router Chain\"",
+              "url": "https://github.com/langchain-ai/langchain/issues/5163",
+              "comments": 22
+            },
+            {
+              "title": "Using GPT 4 or GPT 3.5 with SQL Database Agent throws OutputParserException: Could not parse LLM output:",
+              "url": "https://github.com/langchain-ai/langchain/issues/5876",
+              "comments": 21
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 11,
+          "examples": [
+            {
+              "title": "[Bug]: Chain-of-Abstraction Failed at very simple request due to parsing in the output_parser",
+              "url": "https://github.com/run-llama/llama_index/issues/16296",
+              "comments": 10
+            },
+            {
+              "title": "[Bug]: SubQuestionQueryEngine generates a python script instead of markdown with questions causing OutputParserException",
+              "url": "https://github.com/run-llama/llama_index/issues/13498",
+              "comments": 9
+            },
+            {
+              "title": "[Question]: How can I set output_parser locally?",
+              "url": "https://github.com/run-llama/llama_index/issues/11497",
+              "comments": 8
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 1,
+          "examples": [
+            {
+              "title": "`DocumentParser` as `output_parser` in PromptTemplate",
+              "url": "https://github.com/deepset-ai/haystack/issues/5360",
+              "comments": 1
+            }
+          ]
+        }
+      },
+      "total": 77
+    },
+    "lost_in_middle": {
+      "fault": "F5b document position",
+      "query": "\"LongContextReorder\" OR \"lost in the middle\" OR \"LostInTheMiddle\" in:title",
+      "per_repo": {
+        "langchain-ai/langchain": {
+          "count": 1,
+          "examples": [
+            {
+              "title": "how to use LongContextReorder with RetrievalQAChain ",
+              "url": "https://github.com/langchain-ai/langchain/issues/10834",
+              "comments": 9
+            }
+          ]
+        },
+        "run-llama/llama_index": {
+          "count": 1,
+          "examples": [
+            {
+              "title": "[Question]: Difference between longcontextreorder and flagembeddingreranker",
+              "url": "https://github.com/run-llama/llama_index/issues/12908",
+              "comments": 3
+            }
+          ]
+        },
+        "deepset-ai/haystack": {
+          "count": 0,
+          "examples": []
+        }
+      },
+      "total": 2
+    }
+  }
+}

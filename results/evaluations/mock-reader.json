@@ -1,0 +1,528 @@
+{
+  "model": "mock-reader",
+  "n_questions": 20,
+  "design": "pairwise",
+  "cells": 22,
+  "top_k": 3,
+  "prompt": "P1",
+  "theta": 0.8,
+  "healthy_quality": 1.0,
+  "release_decision_healthy": {
+    "decision": "RELEASE",
+    "mean": 1.0,
+    "lcb": 1.0,
+    "ucb": 1.0,
+    "reasons": [
+      "LCB 1.000 >= theta 0.8"
+    ],
+    "confidence": 1.0,
+    "supporting_findings": []
+  },
+  "main_effects": {
+    "retrieval_degradation": {
+      "effect": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    },
+    "context_truncation": {
+      "effect": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    },
+    "prompt_conflict": {
+      "effect": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    },
+    "memory_contamination": {
+      "effect": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0
+    },
+    "postprocessor_transform": {
+      "effect": -0.20000000000000004,
+      "ci": [
+        -0.27841186530632056,
+        -0.12158813469367949
+      ],
+      "p": 3.75344902419193e-05
+    },
+    "guardrail_false_positive": {
+      "effect": -0.25,
+      "ci": [
+        -0.45792085631344537,
+        -0.04207914368655463
+      ],
+      "p": 0.020991504670164814
+    }
+  },
+  "pairs": [
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "context_truncation"
+      ],
+      "I": -0.6,
+      "ci": [
+        -0.8352355959189616,
+        -0.3647644040810384
+      ],
+      "p_adj": 0.0005630173536287923,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        0.4
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "prompt_conflict",
+        "memory_contamination"
+      ],
+      "I": -0.2,
+      "ci": [
+        -0.39206905978032836,
+        -0.007930940219671695
+      ],
+      "p_adj": 0.5892080139470245,
+      "verdict": "inconclusive",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        0.8
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "prompt_conflict"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "memory_contamination"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.20000000000000018,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.7999999999999998,
+        0.7999999999999998
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": 0.0,
+      "main_j": -0.25,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "prompt_conflict"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "memory_contamination"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.20000000000000018,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.7999999999999998,
+        0.7999999999999998
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "context_truncation",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": 0.0,
+      "main_j": -0.25,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "prompt_conflict",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.20000000000000018,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.7999999999999998,
+        0.7999999999999998
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "prompt_conflict",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": 0.0,
+      "main_j": -0.25,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "memory_contamination",
+        "postprocessor_transform"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": -0.20000000000000018,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.7999999999999998,
+        0.7999999999999998
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "memory_contamination",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": 0.0,
+      "main_j": -0.25,
+      "cell_means": [
+        1.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "n": 20
+    },
+    {
+      "config": "eval",
+      "pair": [
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ],
+      "I": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p_adj": 1.0,
+      "verdict": "no_interaction",
+      "logit_consistent": false,
+      "main_i": -0.20000000000000018,
+      "main_j": -0.25,
+      "cell_means": [
+        1.0,
+        0.7999999999999998,
+        0.75,
+        0.5499999999999998
+      ],
+      "n": 20
+    }
+  ],
+  "three_way": [],
+  "supported": [
+    {
+      "config": "eval",
+      "pair": [
+        "retrieval_degradation",
+        "context_truncation"
+      ],
+      "I": -0.6,
+      "ci": [
+        -0.8352355959189616,
+        -0.3647644040810384
+      ],
+      "p_adj": 0.0005630173536287923,
+      "verdict": "interaction_supported",
+      "logit_consistent": true,
+      "main_i": 0.0,
+      "main_j": 0.0,
+      "cell_means": [
+        1.0,
+        1.0,
+        1.0,
+        0.4
+      ],
+      "n": 20
+    }
+  ],
+  "repair": {
+    "sets": [
+      [
+        "context_truncation",
+        "prompt_conflict",
+        "postprocessor_transform",
+        "guardrail_false_positive"
+      ]
+    ],
+    "cost": 5.0,
+    "verifications": 2,
+    "verified_mean": 1.0,
+    "success": true,
+    "fix_all_cost": 10.0
+  },
+  "samples": [
+    {
+      "question": "In what year was Lissk Collective founded?",
+      "gold": "1911",
+      "answer": "1911",
+      "score": 1.0
+    },
+    {
+      "question": "Who is the current chief executive of Danfen Systems?",
+      "gold": "Elka Linde",
+      "answer": "Elka Linde",
+      "score": 1.0
+    },
+    {
+      "question": "Who founded Bramir Collective?",
+      "gold": "Sefi Pellin",
+      "answer": "Sefi Pellin",
+      "score": 1.0
+    },
+    {
+      "question": "How many people does Listraly Systems employ?",
+      "gold": "1,118",
+      "answer": "1,118",
+      "score": 1.0
+    },
+    {
+      "question": "What is Mortra Group best known for making?",
+      "gold": "wind turbines",
+      "answer": "wind turbines",
+      "score": 1.0
+    },
+    {
+      "question": "How many people does Kene Systems employ?",
+      "gold": "696",
+      "answer": "696",
+      "score": 1.0
+    },
+    {
+      "question": "Who founded Tralis Holdings?",
+      "gold": "Sefi Ostrem",
+      "answer": "Sefi Ostrem",
+      "score": 1.0
+    },
+    {
+      "question": "How many people does Ultorlis Holdings employ?",
+      "gold": "6,287",
+      "answer": "6,287",
+      "score": 1.0
+    }
+  ],
+  "llm_calls": 132,
+  "seconds": 1.4619016647338867,
+  "pairs_tested": 15
+}

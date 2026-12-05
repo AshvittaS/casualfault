@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causalfault"
+version = "0.2.0"
+license = "MIT"
+description = "Configuration-conditioned causal fault interaction discovery for LLM applications (research prototype)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pydantic>=2.5",
+    "networkx>=3.2",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+# real local LLMs (install torch separately for your CUDA/CPU build, see Dockerfile)
+llm = ["transformers>=4.45", "safetensors>=0.4", "huggingface_hub>=0.24", "accelerate>=0.30"]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "httpx>=0.27"]
+causal = ["dowhy>=0.11", "econml>=0.15", "statsmodels>=0.14"]
+
+[tool.setuptools.packages.find]
+include = ["causalfault*"]
+
+[tool.setuptools.package-data]
+"causalfault.api" = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

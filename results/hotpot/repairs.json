@@ -1,0 +1,214 @@
+{
+  "H1": {
+    "exhaustive": {
+      "repaired": [],
+      "cost": NaN,
+      "mean": NaN,
+      "lcb": NaN,
+      "verifications": 64,
+      "success": false
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.24936118511118507,
+      "lcb": 0.21157623738519762,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.24936118511118507,
+      "lcb": 0.1929248228173887,
+      "verifications": 7,
+      "success": false
+    },
+    "additive_model": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.24936118511118507,
+      "lcb": 0.19181444934326197,
+      "verifications": 8,
+      "success": false
+    },
+    "interaction_aware": {
+      "repaired": [],
+      "cost": 8.0,
+      "mean": 0.24936118511118507,
+      "lcb": 0.18423170710906445,
+      "verifications": 21,
+      "success": false
+    },
+    "theta": 0.199
+  },
+  "H2": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.4415396825396825,
+      "lcb": 0.3563942834393291,
+      "verifications": 59,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.4216904761904762,
+      "lcb": 0.3777743935529959,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.4415396825396825,
+      "lcb": 0.3758054928106583,
+      "verifications": 6,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.4415396825396825,
+      "lcb": 0.36808477124706207,
+      "verifications": 13,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 6.0,
+      "mean": 0.4415396825396825,
+      "lcb": 0.3733870992668374,
+      "verifications": 6,
+      "success": true
+    },
+    "theta": 0.337
+  },
+  "H3": {
+    "exhaustive": {
+      "repaired": [],
+      "cost": NaN,
+      "mean": NaN,
+      "lcb": NaN,
+      "verifications": 64,
+      "success": false
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "context_window_truncation",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.37059326237344814,
+      "lcb": 0.3284021112023071,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 7.0,
+      "mean": 0.36706645097821566,
+      "lcb": 0.3036948348308005,
+      "verifications": 6,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 7.0,
+      "mean": 0.36706645097821566,
+      "lcb": 0.30040466196375415,
+      "verifications": 9,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "topk_too_small",
+          "chunking_misconfig",
+          "reranker_order_bug",
+          "prompt_template_bug",
+          "strict_output_parser"
+        ]
+      ],
+      "cost": 7.0,
+      "mean": 0.36706645097821566,
+      "lcb": 0.29681053187466333,
+      "verifications": 14,
+      "success": true
+    },
+    "theta": 0.296
+  }
+}

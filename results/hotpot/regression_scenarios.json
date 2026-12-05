@@ -1,0 +1,70 @@
+[
+  {
+    "id": "interaction::H2::reranker_order_bugxcontext_window_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "H2",
+    "faults": [
+      "reranker_order_bug",
+      "context_window_truncation"
+    ],
+    "query_ids": [
+      "5a77152355429966f1a36c2e",
+      "5a800ca555429969796c1bac",
+      "5a8da70a5542994ba4e3dcea",
+      "5a79e1275542990198eaefe7",
+      "5ae75a4c5542997b22f6a6f1",
+      "5ae2090a5542997f29b3c214",
+      "5abb2f2f554299232ef4a3d7",
+      "5a866e7e554299211dda2b29",
+      "5ac13a3d5542996f0d89cc75",
+      "5ab875bd55429916710eb062",
+      "5add21555542992ae4cec496",
+      "5a7380e855429905862fe041",
+      "5abdc74755429965af743e36",
+      "5a8f541e5542992414482a53",
+      "5ac371aa5542995ef918c191",
+      "5ab94bc2554299743d22eacf",
+      "5a7eb9f355429934daa2fc53",
+      "5adfa22655429942ec259ac4",
+      "5ae701b2554299572ea54680",
+      "5ae0f5fc554299422ee9957c"
+    ],
+    "observed_I": -0.11805150949268599,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "interaction::H3::reranker_order_bugxcontext_window_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "H3",
+    "faults": [
+      "reranker_order_bug",
+      "context_window_truncation"
+    ],
+    "query_ids": [
+      "5aba926f55429901930fa83e",
+      "5a7f85505542995d8a8dde95",
+      "5ac371aa5542995ef918c191",
+      "5abd64cb55429933744ab7ad",
+      "5a7af23a55429931da12c994",
+      "5a7da6cb5542990b8f5039ff",
+      "5adc6825554299438c868da1",
+      "5ab2b7c1554299166977406a",
+      "5abb2f2f554299232ef4a3d7",
+      "5a8adc935542992d82986fb0",
+      "5ae2090a5542997f29b3c214",
+      "5a775f8a5542994aec3b72ba",
+      "5ac3a2fa5542993915413857",
+      "5add21555542992ae4cec496",
+      "5addf9e05542997dc79070f9",
+      "5a7380e855429905862fe041",
+      "5abdc74755429965af743e36",
+      "5a8d651955429941ae14dfaf",
+      "5adfa22655429942ec259ac4",
+      "5ab875bd55429916710eb062"
+    ],
+    "observed_I": -0.08472856644028179,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  }
+]

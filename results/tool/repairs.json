@@ -1,0 +1,168 @@
+{
+  "T1": {
+    "exhaustive": {
+      "repaired": [],
+      "cost": NaN,
+      "mean": NaN,
+      "lcb": NaN,
+      "verifications": 64,
+      "success": false
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 11.0,
+      "mean": 0.7125,
+      "lcb": 0.6531148493319565,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 0.70625,
+      "lcb": 0.6167669818846441,
+      "verifications": 6,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 0.70625,
+      "lcb": 0.6188505871466906,
+      "verifications": 5,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 0.70625,
+      "lcb": 0.6188505871466906,
+      "verifications": 5,
+      "success": true
+    }
+  },
+  "T2": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.78125,
+      "lcb": 0.6757354799320249,
+      "verifications": 57,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 11.0,
+      "mean": 0.9,
+      "lcb": 0.860637039125341,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.78125,
+      "lcb": 0.7000340176529096,
+      "verifications": 5,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.78125,
+      "lcb": 0.698421518196362,
+      "verifications": 3,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ],
+        [
+          "tool_corruption",
+          "calculator_failure",
+          "memory_contamination",
+          "postprocessor_transform"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 0.78125,
+      "lcb": 0.6957770379262357,
+      "verifications": 5,
+      "success": true
+    }
+  }
+}

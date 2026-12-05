@@ -1,0 +1,1571 @@
+{
+  "synthetic": {
+    "unbounded": {
+      "ours": {
+        "f1": 0.9857142857142858,
+        "precision": 0.975,
+        "recall": 1.0,
+        "cells": 37.0,
+        "loc_hit": 0.99,
+        "f1_sd": 0.04397050080364947
+      },
+      "shapley_exact": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "cells": 256.0,
+        "loc_hit": 0.99,
+        "f1_sd": 0.0
+      },
+      "shapley_mc": {
+        "f1": 0.34500000000000003,
+        "precision": 0.6,
+        "recall": 0.24999999999999994,
+        "cells": 38.25,
+        "loc_hit": NaN,
+        "f1_sd": 0.3068944615438926
+      },
+      "locating_array": {
+        "f1": 0.6516666666666667,
+        "precision": 0.8666666666666666,
+        "recall": 0.5666666666666667,
+        "cells": 46.9,
+        "loc_hit": NaN,
+        "f1_sd": 0.2996050031203365
+      },
+      "loo": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "cells": 9.0,
+        "loc_hit": 1.0,
+        "f1_sd": 0.0
+      }
+    },
+    "pairwise": {
+      "ours": {
+        "f1": 0.9803571428571429,
+        "precision": 0.9675,
+        "recall": 1.0,
+        "cells": 37.0,
+        "loc_hit": 0.99,
+        "f1_sd": 0.0629081730656143
+      },
+      "shapley_exact": {
+        "f1": 0.5544982794982795,
+        "precision": 0.4167261904761904,
+        "recall": 0.8666666666666666,
+        "cells": 256.0,
+        "loc_hit": 0.8875,
+        "f1_sd": 0.12225064402327122
+      },
+      "shapley_mc": {
+        "f1": 0.16952380952380952,
+        "precision": 0.17916666666666664,
+        "recall": 0.16666666666666669,
+        "cells": 38.25,
+        "loc_hit": NaN,
+        "f1_sd": 0.20733880053531545
+      },
+      "locating_array": {
+        "f1": 0.4133333333333333,
+        "precision": 0.5833333333333333,
+        "recall": 0.35,
+        "cells": 46.9,
+        "loc_hit": NaN,
+        "f1_sd": 0.3844035403990773
+      },
+      "loo": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "cells": 9.0,
+        "loc_hit": 0.7216666666666666,
+        "f1_sd": 0.0
+      }
+    },
+    "higher_order": {
+      "ours": {
+        "f1": 0.9803571428571429,
+        "precision": 0.9675,
+        "recall": 1.0,
+        "cells": 37.0,
+        "loc_hit": 0.99,
+        "f1_sd": 0.0629081730656143
+      },
+      "shapley_exact": {
+        "f1": 0.4794258519258519,
+        "precision": 0.3383639971139971,
+        "recall": 0.8666666666666666,
+        "cells": 256.0,
+        "loc_hit": 0.8791666666666668,
+        "f1_sd": 0.10497611283733731
+      },
+      "shapley_mc": {
+        "f1": 0.14702380952380953,
+        "precision": 0.16416666666666668,
+        "recall": 0.15,
+        "cells": 38.25,
+        "loc_hit": NaN,
+        "f1_sd": 0.2041341940608357
+      },
+      "locating_array": {
+        "f1": 0.2011904761904762,
+        "precision": 0.2708333333333333,
+        "recall": 0.1833333333333333,
+        "cells": 46.9,
+        "loc_hit": NaN,
+        "f1_sd": 0.30719919438247195
+      },
+      "loo": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "cells": 9.0,
+        "loc_hit": 0.6900000000000001,
+        "f1_sd": 0.0
+      }
+    },
+    "floor": {
+      "ours": {
+        "f1": 0.9857142857142858,
+        "precision": 0.975,
+        "recall": 1.0,
+        "cells": 37.0,
+        "loc_hit": 0.99,
+        "f1_sd": 0.04397050080364947
+      },
+      "shapley_exact": {
+        "f1": 0.14380952380952383,
+        "precision": 0.13166666666666668,
+        "recall": 0.16666666666666669,
+        "cells": 256.0,
+        "loc_hit": 0.7058333333333334,
+        "f1_sd": 0.17730192012378182
+      },
+      "shapley_mc": {
+        "f1": 0.19452380952380954,
+        "precision": 0.2791666666666667,
+        "recall": 0.16666666666666669,
+        "cells": 38.25,
+        "loc_hit": NaN,
+        "f1_sd": 0.2285519780780186
+      },
+      "locating_array": {
+        "f1": 0.06666666666666667,
+        "precision": 0.11666666666666665,
+        "recall": 0.05,
+        "cells": 46.9,
+        "loc_hit": NaN,
+        "f1_sd": 0.16578715305161335
+      },
+      "loo": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "cells": 9.0,
+        "loc_hit": 0.49749999999999994,
+        "f1_sd": 0.0
+      }
+    }
+  },
+  "synthetic_repair": {
+    "interaction_aware": {
+      "success": 1.0,
+      "cost_ratio": 1.23,
+      "verifications": 2.75,
+      "attribution_cells": 22.0
+    },
+    "shapley_greedy": {
+      "success": 1.0,
+      "cost_ratio": 1.4549999999999998,
+      "verifications": 4.4,
+      "attribution_cells": 64.0
+    },
+    "loo_greedy": {
+      "success": 1.0,
+      "cost_ratio": 1.5074999999999998,
+      "verifications": 4.3,
+      "attribution_cells": 7.0
+    },
+    "exhaustive": {
+      "success": 1.0,
+      "cost_ratio": 1.23,
+      "verifications": 26.7,
+      "attribution_cells": 22.0
+    }
+  },
+  "rag": {
+    "C1": {
+      "ours": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "shapley_exact": [
+        "context_truncation x memory_contamination",
+        "retrieval_degradation x context_truncation",
+        "retrieval_degradation x postprocessor_transform"
+      ],
+      "shapley_mc_equal_budget": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "locating_array": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "phi": {
+        "retrieval_degradation": 0.2369675925925926,
+        "context_truncation": 0.16353009259259257,
+        "prompt_conflict": -0.006261574074074073,
+        "memory_contamination": 0.12915509259259259,
+        "postprocessor_transform": 0.13265046296296298,
+        "guardrail_false_positive": 0.08631944444444445
+      },
+      "loo": {
+        "retrieval_degradation": 0.35,
+        "context_truncation": 0.26805555555555555,
+        "prompt_conflict": -0.008333333333333333,
+        "memory_contamination": 0.03749999999999999,
+        "postprocessor_transform": 0.06319444444444446,
+        "guardrail_false_positive": 0.0375
+      },
+      "pairs": [
+        {
+          "pair": [
+            "retrieval_degradation",
+            "context_truncation"
+          ],
+          "I_ours": -0.525,
+          "shapley_interaction": -0.4092592592592592
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "prompt_conflict"
+          ],
+          "I_ours": -0.008333333333333333,
+          "shapley_interaction": -0.005092592592592593
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "memory_contamination"
+          ],
+          "I_ours": -0.016666666666666666,
+          "shapley_interaction": 0.02407407407407407
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.011805555555555559,
+          "shapley_interaction": 0.053819444444444434
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0125,
+          "shapley_interaction": 0.03854166666666667
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "prompt_conflict"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.00034722222222222283
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "memory_contamination"
+          ],
+          "I_ours": 0.052083333333333336,
+          "shapley_interaction": 0.0798611111111111
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "postprocessor_transform"
+          ],
+          "I_ours": -0.004861111111111111,
+          "shapley_interaction": 0.03148148148148148
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.023263888888888886
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "memory_contamination"
+          ],
+          "I_ours": 0.020833333333333332,
+          "shapley_interaction": 0.010763888888888889
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "postprocessor_transform"
+          ],
+          "I_ours": -0.001388888888888889,
+          "shapley_interaction": -0.0021990740740740746
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.000347222222222222
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.04861111111111112,
+          "shapley_interaction": 0.0349537037037037
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.020833333333333332,
+          "shapley_interaction": 0.021180555555555557
+        },
+        {
+          "pair": [
+            "postprocessor_transform",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0
+        }
+      ]
+    },
+    "C2": {
+      "ours": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "shapley_exact": [
+        "context_truncation x memory_contamination",
+        "retrieval_degradation x context_truncation"
+      ],
+      "shapley_mc_equal_budget": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "locating_array": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "phi": {
+        "retrieval_degradation": 0.22599537037037037,
+        "context_truncation": 0.1731018518518518,
+        "prompt_conflict": -0.00045138888888888914,
+        "memory_contamination": 0.13207175925925926,
+        "postprocessor_transform": 0.1308101851851852,
+        "guardrail_false_positive": 0.09055555555555558
+      },
+      "loo": {
+        "retrieval_degradation": 0.35,
+        "context_truncation": 0.2861111111111111,
+        "prompt_conflict": 0.0,
+        "memory_contamination": 0.056944444444444436,
+        "postprocessor_transform": 0.05833333333333334,
+        "guardrail_false_positive": 0.04583333333333333
+      },
+      "pairs": [
+        {
+          "pair": [
+            "retrieval_degradation",
+            "context_truncation"
+          ],
+          "I_ours": -0.5541666666666667,
+          "shapley_interaction": -0.4202546296296296
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "prompt_conflict"
+          ],
+          "I_ours": -0.014583333333333334,
+          "shapley_interaction": -0.011689814814814816
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "memory_contamination"
+          ],
+          "I_ours": -0.014583333333333334,
+          "shapley_interaction": 0.023495370370370364
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.0076388888888888895,
+          "shapley_interaction": 0.046643518518518515
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.004166666666666667,
+          "shapley_interaction": 0.034722222222222224
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "prompt_conflict"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0018518518518518517
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "memory_contamination"
+          ],
+          "I_ours": 0.016666666666666666,
+          "shapley_interaction": 0.05231481481481481
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "postprocessor_transform"
+          ],
+          "I_ours": -0.0027777777777777788,
+          "shapley_interaction": 0.038310185185185176
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.024999999999999998
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "memory_contamination"
+          ],
+          "I_ours": 0.03333333333333333,
+          "shapley_interaction": 0.009837962962962963
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0006944444444444445
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": -0.0006944444444444445
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.04861111111111112,
+          "shapley_interaction": 0.03726851851851852
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.020833333333333332,
+          "shapley_interaction": 0.015972222222222224
+        },
+        {
+          "pair": [
+            "postprocessor_transform",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0
+        }
+      ]
+    },
+    "C3": {
+      "ours": [
+        "context_truncation x memory_contamination",
+        "memory_contamination x guardrail_false_positive",
+        "retrieval_degradation x context_truncation"
+      ],
+      "shapley_exact": [
+        "context_truncation x memory_contamination",
+        "retrieval_degradation x context_truncation",
+        "retrieval_degradation x memory_contamination"
+      ],
+      "shapley_mc_equal_budget": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "locating_array": [
+        "context_truncation x memory_contamination",
+        "memory_contamination x guardrail_false_positive",
+        "memory_contamination x postprocessor_transform",
+        "retrieval_degradation x context_truncation"
+      ],
+      "phi": {
+        "retrieval_degradation": 0.21109953703703702,
+        "context_truncation": 0.19333333333333336,
+        "prompt_conflict": 0.0025347222222222216,
+        "memory_contamination": 0.13505787037037037,
+        "postprocessor_transform": 0.1406134259259259,
+        "guardrail_false_positive": 0.08402777777777778
+      },
+      "loo": {
+        "retrieval_degradation": 0.3513888888888889,
+        "context_truncation": 0.33194444444444443,
+        "prompt_conflict": 0.008333333333333333,
+        "memory_contamination": 0.041666666666666664,
+        "postprocessor_transform": 0.07083333333333333,
+        "guardrail_false_positive": 0.0375
+      },
+      "pairs": [
+        {
+          "pair": [
+            "retrieval_degradation",
+            "context_truncation"
+          ],
+          "I_ours": -0.575,
+          "shapley_interaction": -0.4688657407407407
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "prompt_conflict"
+          ],
+          "I_ours": 0.004166666666666667,
+          "shapley_interaction": -0.00162037037037037
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "memory_contamination"
+          ],
+          "I_ours": 0.041666666666666664,
+          "shapley_interaction": 0.05671296296296296
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.004166666666666667,
+          "shapley_interaction": 0.04849537037037036
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.026388888888888885
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "prompt_conflict"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": -0.001967592592592592
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "memory_contamination"
+          ],
+          "I_ours": 0.07083333333333333,
+          "shapley_interaction": 0.07719907407407407
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0380787037037037
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.023611111111111107
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "memory_contamination"
+          ],
+          "I_ours": 0.00625,
+          "shapley_interaction": -0.003819444444444444
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0011574074074074076
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": -0.0020833333333333333
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.044444444444444446,
+          "shapley_interaction": 0.03032407407407407
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.05416666666666667,
+          "shapley_interaction": 0.03541666666666667
+        },
+        {
+          "pair": [
+            "postprocessor_transform",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0
+        }
+      ]
+    },
+    "C4": {
+      "ours": [
+        "retrieval_degradation x context_truncation",
+        "retrieval_degradation x postprocessor_transform"
+      ],
+      "shapley_exact": [
+        "context_truncation x postprocessor_transform",
+        "retrieval_degradation x context_truncation",
+        "retrieval_degradation x memory_contamination"
+      ],
+      "shapley_mc_equal_budget": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "locating_array": [
+        "retrieval_degradation x context_truncation"
+      ],
+      "phi": {
+        "retrieval_degradation": 0.25062500000000004,
+        "context_truncation": 0.10127314814814815,
+        "prompt_conflict": 0.0024074074074074076,
+        "memory_contamination": 0.1340162037037037,
+        "postprocessor_transform": 0.1491087962962963,
+        "guardrail_false_positive": 0.07576388888888891
+      },
+      "loo": {
+        "retrieval_degradation": 0.28888888888888886,
+        "context_truncation": 0.14166666666666666,
+        "prompt_conflict": 0.0,
+        "memory_contamination": 0.05277777777777777,
+        "postprocessor_transform": 0.06736111111111112,
+        "guardrail_false_positive": 0.029166666666666667
+      },
+      "pairs": [
+        {
+          "pair": [
+            "retrieval_degradation",
+            "context_truncation"
+          ],
+          "I_ours": -0.3958333333333333,
+          "shapley_interaction": -0.26519675925925923
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "prompt_conflict"
+          ],
+          "I_ours": -0.01875,
+          "shapley_interaction": -0.009525462962962963
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "memory_contamination"
+          ],
+          "I_ours": 0.022916666666666665,
+          "shapley_interaction": 0.05447916666666667
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "postprocessor_transform"
+          ],
+          "I_ours": -0.06111111111111111,
+          "shapley_interaction": 0.025312499999999995
+        },
+        {
+          "pair": [
+            "retrieval_degradation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.03333333333333333,
+          "shapley_interaction": 0.04354166666666667
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "prompt_conflict"
+          ],
+          "I_ours": -0.0125,
+          "shapley_interaction": 0.006793981481481482
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "memory_contamination"
+          ],
+          "I_ours": -0.00625,
+          "shapley_interaction": 0.02947916666666666
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.01388888888888889,
+          "shapley_interaction": 0.06802083333333334
+        },
+        {
+          "pair": [
+            "context_truncation",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.010902777777777779
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "memory_contamination"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.0004282407407407411
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "postprocessor_transform"
+          ],
+          "I_ours": -0.00972222222222222,
+          "shapley_interaction": -0.000960648148148147
+        },
+        {
+          "pair": [
+            "prompt_conflict",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": -0.000902777777777778
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "postprocessor_transform"
+          ],
+          "I_ours": 0.03125000000000001,
+          "shapley_interaction": 0.03179398148148148
+        },
+        {
+          "pair": [
+            "memory_contamination",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0375,
+          "shapley_interaction": 0.033125
+        },
+        {
+          "pair": [
+            "postprocessor_transform",
+            "guardrail_false_positive"
+          ],
+          "I_ours": 0.0,
+          "shapley_interaction": 0.005000000000000001
+        }
+      ]
+    }
+  },
+  "hotpot": {
+    "H1": {
+      "ours": [
+        "chunking_misconfig x reranker_order_bug",
+        "reranker_order_bug x prompt_template_bug"
+      ],
+      "shapley_exact": [
+        "reranker_order_bug x prompt_template_bug"
+      ],
+      "shapley_mc_equal_budget": [],
+      "locating_array": [],
+      "phi": {
+        "topk_too_small": 0.0006607725735309082,
+        "chunking_misconfig": 0.007542939881039033,
+        "reranker_order_bug": 0.03281506293587398,
+        "context_window_truncation": -0.002060274620555839,
+        "prompt_template_bug": 0.12892747783751823,
+        "strict_output_parser": 0.0814752065037788
+      },
+      "loo": {
+        "topk_too_small": 0.0,
+        "chunking_misconfig": 0.0,
+        "reranker_order_bug": 0.0,
+        "context_window_truncation": 0.0,
+        "prompt_template_bug": 0.11740701831434097,
+        "strict_output_parser": 0.08721196821231146
+      },
+      "pairs": [
+        {
+          "pair": [
+            "topk_too_small",
+            "chunking_misconfig"
+          ],
+          "I_ours": -0.023271085383924715,
+          "shapley_interaction": -0.02704803341632435
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.058290754712749596,
+          "shapley_interaction": 0.015303897704216463
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.0019889609301373995,
+          "shapley_interaction": -0.0027359882282224925
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.010832895328316423,
+          "shapley_interaction": 0.01220014246693084
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.01872361897361897,
+          "shapley_interaction": 0.005871348319114207
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.08950965679010053,
+          "shapley_interaction": 0.029841011385550995
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.0019889609301373995,
+          "shapley_interaction": -0.0031754201413386157
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "prompt_template_bug"
+          ],
+          "I_ours": -0.0037013347395206844,
+          "shapley_interaction": -0.0021451300301487614
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.025291167037297068,
+          "shapley_interaction": 0.021468410555895788
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.018190508837567662,
+          "shapley_interaction": 0.0033907016000282266
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.09866618388914794,
+          "shapley_interaction": 0.0531539307300117
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.011492028124381064,
+          "shapley_interaction": -0.0026580005206194245
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.005162715566740337,
+          "shapley_interaction": -0.0032132484813470383
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.013415800974624505,
+          "shapley_interaction": 0.0037449943207425148
+        },
+        {
+          "pair": [
+            "prompt_template_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.03468963759128653,
+          "shapley_interaction": -0.039184943183666845
+        }
+      ]
+    },
+    "H2": {
+      "ours": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation"
+      ],
+      "shapley_exact": [
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser"
+      ],
+      "shapley_mc_equal_budget": [
+        "chunking_misconfig x strict_output_parser"
+      ],
+      "locating_array": [
+        "prompt_template_bug x strict_output_parser"
+      ],
+      "phi": {
+        "topk_too_small": 0.010800160328172848,
+        "chunking_misconfig": 0.015361627990471707,
+        "reranker_order_bug": 0.002727087144005529,
+        "context_window_truncation": 0.005167013009719857,
+        "prompt_template_bug": 0.19646265004206456,
+        "strict_output_parser": 0.19117193767604163
+      },
+      "loo": {
+        "topk_too_small": 0.0,
+        "chunking_misconfig": 0.0,
+        "reranker_order_bug": 0.0,
+        "context_window_truncation": 0.0,
+        "prompt_template_bug": 0.12174603174603175,
+        "strict_output_parser": 0.0916958959840191
+      },
+      "pairs": [
+        {
+          "pair": [
+            "topk_too_small",
+            "chunking_misconfig"
+          ],
+          "I_ours": -0.03428412328412328,
+          "shapley_interaction": -0.013604882952519581
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "reranker_order_bug"
+          ],
+          "I_ours": -0.052867021867021864,
+          "shapley_interaction": -0.0040293852405336675
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.00014939309056956137,
+          "shapley_interaction": 0.008783600807255739
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.016627032416041704,
+          "shapley_interaction": 0.01345792880186574
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.0039074074074074054,
+          "shapley_interaction": 0.013820588511781699
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "reranker_order_bug"
+          ],
+          "I_ours": -0.03298758648758649,
+          "shapley_interaction": -0.0015394632227310467
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.00014939309056956137,
+          "shapley_interaction": 0.00804059746556819
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.024645398528673534,
+          "shapley_interaction": -0.003651230179648204
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.1017142857142857,
+          "shapley_interaction": 0.06183698947134122
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.11805150949268599,
+          "shapley_interaction": -0.025281795719025495
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "prompt_template_bug"
+          ],
+          "I_ours": -0.01645665075540563,
+          "shapley_interaction": 0.010168935794923365
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.013595238095238094,
+          "shapley_interaction": 0.0008325020381604935
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "prompt_template_bug"
+          ],
+          "I_ours": -0.007074589671756182,
+          "shapley_interaction": 0.0048784975426211345
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.007932461873638344,
+          "shapley_interaction": 0.003429706813010869
+        },
+        {
+          "pair": [
+            "prompt_template_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.2039818353848349,
+          "shapley_interaction": 0.15372823252560194
+        }
+      ]
+    },
+    "H3": {
+      "ours": [
+        "chunking_misconfig x prompt_template_bug",
+        "chunking_misconfig x strict_output_parser",
+        "prompt_template_bug x strict_output_parser",
+        "reranker_order_bug x context_window_truncation",
+        "topk_too_small x strict_output_parser"
+      ],
+      "shapley_exact": [],
+      "shapley_mc_equal_budget": [
+        "chunking_misconfig x strict_output_parser"
+      ],
+      "locating_array": [],
+      "phi": {
+        "topk_too_small": -0.0009309140404726768,
+        "chunking_misconfig": 0.023788386664983074,
+        "reranker_order_bug": 0.008245897538097027,
+        "context_window_truncation": 0.003093997626144729,
+        "prompt_template_bug": 0.23833270007764612,
+        "strict_output_parser": 0.09806319450704987
+      },
+      "loo": {
+        "topk_too_small": 0.0,
+        "chunking_misconfig": 0.0,
+        "reranker_order_bug": 0.0,
+        "context_window_truncation": 0.0,
+        "prompt_template_bug": 0.22917602767602763,
+        "strict_output_parser": 0.08943369130059801
+      },
+      "pairs": [
+        {
+          "pair": [
+            "topk_too_small",
+            "chunking_misconfig"
+          ],
+          "I_ours": -0.00517358842281443,
+          "shapley_interaction": -0.02080595953538028
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.011007817718344033,
+          "shapley_interaction": 0.004698446809373023
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.0035268113952324504,
+          "shapley_interaction": 0.004901652445746911
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.010499628935050928,
+          "shapley_interaction": -0.005875881658355561
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.08947426647426648,
+          "shapley_interaction": 0.03319500392029894
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.024891695421881178,
+          "shapley_interaction": 0.010398419190000044
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.0035268113952324504,
+          "shapley_interaction": 0.00486897270718482
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.06226097402968448,
+          "shapley_interaction": 0.041865222311368244
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.07686315536315536,
+          "shapley_interaction": 0.029152851086518692
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.08472856644028179,
+          "shapley_interaction": -0.02127435094961175
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.01815234747138996,
+          "shapley_interaction": 0.014497477385666317
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.02385521885521885,
+          "shapley_interaction": 0.009025499190249756
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "prompt_template_bug"
+          ],
+          "I_ours": -0.0012972316566340013,
+          "shapley_interaction": 0.0017257441060239017
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.04572294372294372,
+          "shapley_interaction": 0.013304793085888568
+        },
+        {
+          "pair": [
+            "prompt_template_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.05544683662707623,
+          "shapley_interaction": -0.014730164701880091
+        }
+      ]
+    }
+  },
+  "musique": {
+    "M1": {
+      "ours": [],
+      "shapley_exact": [],
+      "shapley_mc_equal_budget": [],
+      "locating_array": [],
+      "phi": {
+        "topk_too_small": 0.008836912219786178,
+        "chunking_misconfig": 0.011609639789011805,
+        "reranker_order_bug": 0.004901872799374923,
+        "context_window_truncation": 0.004166887745461811,
+        "prompt_template_bug": 0.058589967406922024,
+        "strict_output_parser": 0.03239969815311702
+      },
+      "loo": {
+        "topk_too_small": 0.0,
+        "chunking_misconfig": 0.0,
+        "reranker_order_bug": 0.0,
+        "context_window_truncation": 0.0,
+        "prompt_template_bug": 0.059346459242138334,
+        "strict_output_parser": 0.04567027304003679
+      },
+      "pairs": [
+        {
+          "pair": [
+            "topk_too_small",
+            "chunking_misconfig"
+          ],
+          "I_ours": 0.024802079390097917,
+          "shapley_interaction": 0.004133196313653473
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.01706300959606612,
+          "shapley_interaction": 0.004572496047403977
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.020391695866964304,
+          "shapley_interaction": 0.005098862998658863
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.03807201158995106,
+          "shapley_interaction": 0.014768343848592004
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.009113229765403678,
+          "shapley_interaction": 0.0036932004060212086
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.01472938934026528,
+          "shapley_interaction": 0.002318554688580732
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.020743746562264426,
+          "shapley_interaction": 0.005216213230425571
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.03493525877752971,
+          "shapley_interaction": 0.015571843274871561
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.015874584352845222,
+          "shapley_interaction": 0.008780793091074381
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.013546336430970944,
+          "shapley_interaction": 0.0034155088520831166
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.02242528177294016,
+          "shapley_interaction": 0.009709847990989454
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.008391704294714327,
+          "shapley_interaction": -0.0029461342378809285
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.020170784143904708,
+          "shapley_interaction": 0.004953160247278063
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.007762406675450153,
+          "shapley_interaction": 0.002060001233818818
+        },
+        {
+          "pair": [
+            "prompt_template_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.02571212455893344,
+          "shapley_interaction": -0.03340746729109968
+        }
+      ]
+    },
+    "M2": {
+      "ours": [
+        "chunking_misconfig x prompt_template_bug"
+      ],
+      "shapley_exact": [],
+      "shapley_mc_equal_budget": [],
+      "locating_array": [],
+      "phi": {
+        "topk_too_small": 0.012346658794848734,
+        "chunking_misconfig": 0.01652144602616362,
+        "reranker_order_bug": 0.003503893415191766,
+        "context_window_truncation": 0.0072461090914535285,
+        "prompt_template_bug": 0.09388834733013159,
+        "strict_output_parser": 0.061761562349358215
+      },
+      "loo": {
+        "topk_too_small": 0.0,
+        "chunking_misconfig": 0.0,
+        "reranker_order_bug": 0.0,
+        "context_window_truncation": 0.0,
+        "prompt_template_bug": 0.07451099625012668,
+        "strict_output_parser": 0.04288788316772544
+      },
+      "pairs": [
+        {
+          "pair": [
+            "topk_too_small",
+            "chunking_misconfig"
+          ],
+          "I_ours": 0.03066277832164119,
+          "shapley_interaction": 0.009544583200537833
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "reranker_order_bug"
+          ],
+          "I_ours": -0.003750861462842576,
+          "shapley_interaction": 0.0009062007828686915
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.02361881893654469,
+          "shapley_interaction": 0.00990467820813803
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.03715900892775754,
+          "shapley_interaction": 0.015343321181450834
+        },
+        {
+          "pair": [
+            "topk_too_small",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.013579657057917928,
+          "shapley_interaction": 0.005504903315641138
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "reranker_order_bug"
+          ],
+          "I_ours": 0.01205838776171257,
+          "shapley_interaction": 0.009598506535404453
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "context_window_truncation"
+          ],
+          "I_ours": 0.02361881893654469,
+          "shapley_interaction": 0.00995535217185547
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.06434695962457546,
+          "shapley_interaction": 0.016266263891711104
+        },
+        {
+          "pair": [
+            "chunking_misconfig",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.03856771248075597,
+          "shapley_interaction": 0.019756646278364962
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "context_window_truncation"
+          ],
+          "I_ours": -0.02650174491606717,
+          "shapley_interaction": -0.005195409642604177
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.009635705142507328,
+          "shapley_interaction": 0.005667626956109881
+        },
+        {
+          "pair": [
+            "reranker_order_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.005183478073503653,
+          "shapley_interaction": -1.2271211882458407e-05
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "prompt_template_bug"
+          ],
+          "I_ours": 0.027846328043629503,
+          "shapley_interaction": 0.010316489117518236
+        },
+        {
+          "pair": [
+            "context_window_truncation",
+            "strict_output_parser"
+          ],
+          "I_ours": -0.013749535488665922,
+          "shapley_interaction": -0.0013622909183628703
+        },
+        {
+          "pair": [
+            "prompt_template_bug",
+            "strict_output_parser"
+          ],
+          "I_ours": 0.044252498296797706,
+          "shapley_interaction": 0.025320473637771106
+        }
+      ]
+    }
+  }
+}

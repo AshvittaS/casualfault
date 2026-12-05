@@ -1,0 +1,255 @@
+[
+  {
+    "id": "repair::C1::context_truncation+guardrail_false_positive+memory_contamination+postprocessor_transform",
+    "type": "repair_restores_quality",
+    "config": "C1",
+    "faults_present": [
+      "retrieval_degradation",
+      "context_truncation",
+      "prompt_conflict",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "repair": [
+      "context_truncation",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "assert": "LCB(E[Y]) >= 0.8",
+    "verified_lcb": 0.8694970585853146
+  },
+  {
+    "id": "interaction::C1::retrieval_degradationxcontext_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "C1",
+    "faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "query_ids": [
+      "q0000",
+      "q0127",
+      "q0135",
+      "q0140",
+      "q0143",
+      "q0146",
+      "q0148",
+      "q0149",
+      "q0124",
+      "q0151",
+      "q0154",
+      "q0156",
+      "q0158",
+      "q0160",
+      "q0161",
+      "q0163",
+      "q0164",
+      "q0153",
+      "q0121",
+      "q0120"
+    ],
+    "observed_I": -0.525,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "repair::C2::context_truncation+guardrail_false_positive+memory_contamination+postprocessor_transform",
+    "type": "repair_restores_quality",
+    "config": "C2",
+    "faults_present": [
+      "retrieval_degradation",
+      "context_truncation",
+      "prompt_conflict",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "repair": [
+      "context_truncation",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "assert": "LCB(E[Y]) >= 0.8",
+    "verified_lcb": 0.8782697269236643
+  },
+  {
+    "id": "interaction::C2::retrieval_degradationxcontext_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "C2",
+    "faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "query_ids": [
+      "q0200",
+      "q0135",
+      "q0108",
+      "q0143",
+      "q0146",
+      "q0148",
+      "q0149",
+      "q0151",
+      "q0153",
+      "q0000",
+      "q0156",
+      "q0158",
+      "q0160",
+      "q0161",
+      "q0163",
+      "q0164",
+      "q0165",
+      "q0166",
+      "q0142",
+      "q0154"
+    ],
+    "observed_I": -0.5541666666666667,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "repair::C4::guardrail_false_positive+memory_contamination+postprocessor_transform+retrieval_degradation",
+    "type": "repair_restores_quality",
+    "config": "C4",
+    "faults_present": [
+      "retrieval_degradation",
+      "context_truncation",
+      "prompt_conflict",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "repair": [
+      "retrieval_degradation",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "assert": "LCB(E[Y]) >= 0.8",
+    "verified_lcb": 0.8782756619204273
+  },
+  {
+    "id": "interaction::C4::retrieval_degradationxcontext_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "C4",
+    "faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "query_ids": [
+      "q0016",
+      "q0000",
+      "q0156",
+      "q0153",
+      "q0151",
+      "q0146",
+      "q0143",
+      "q0140",
+      "q0121",
+      "q0120",
+      "q0116",
+      "q0114",
+      "q0110",
+      "q0108",
+      "q0106",
+      "q0102",
+      "q0095",
+      "q0093",
+      "q0091",
+      "q0089"
+    ],
+    "observed_I": -0.3958333333333333,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "interaction::C4::retrieval_degradationxpostprocessor_transform",
+    "type": "no_super_additive_degradation",
+    "config": "C4",
+    "faults": [
+      "retrieval_degradation",
+      "postprocessor_transform"
+    ],
+    "query_ids": [
+      "q0034",
+      "q0151",
+      "q0068",
+      "q0042",
+      "q0043",
+      "q0146",
+      "q0230",
+      "q0022",
+      "q0056",
+      "q0181",
+      "q0120",
+      "q0067",
+      "q0237",
+      "q0165",
+      "q0080",
+      "q0038",
+      "q0157",
+      "q0031",
+      "q0026",
+      "q0048"
+    ],
+    "observed_I": -0.06111111111111111,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  },
+  {
+    "id": "repair::C3::context_truncation+memory_contamination+postprocessor_transform",
+    "type": "repair_restores_quality",
+    "config": "C3",
+    "faults_present": [
+      "retrieval_degradation",
+      "context_truncation",
+      "prompt_conflict",
+      "memory_contamination",
+      "postprocessor_transform",
+      "guardrail_false_positive"
+    ],
+    "repair": [
+      "context_truncation",
+      "memory_contamination",
+      "postprocessor_transform"
+    ],
+    "assert": "LCB(E[Y]) >= 0.8",
+    "verified_lcb": 0.8090173297766086
+  },
+  {
+    "id": "interaction::C3::retrieval_degradationxcontext_truncation",
+    "type": "no_super_additive_degradation",
+    "config": "C3",
+    "faults": [
+      "retrieval_degradation",
+      "context_truncation"
+    ],
+    "query_ids": [
+      "q0000",
+      "q0134",
+      "q0135",
+      "q0140",
+      "q0142",
+      "q0143",
+      "q0146",
+      "q0148",
+      "q0149",
+      "q0151",
+      "q0153",
+      "q0154",
+      "q0157",
+      "q0158",
+      "q0160",
+      "q0161",
+      "q0163",
+      "q0164",
+      "q0127",
+      "q0165"
+    ],
+    "observed_I": -0.575,
+    "assert": "I_ij >= -0.05",
+    "rationale": "verified compounding interaction; a fix must remove the excess loss"
+  }
+]

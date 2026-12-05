@@ -1,0 +1,201 @@
+id,config,faults,question,gold,answer,Q,human_correct
+0,C1,context_truncation,Who founded Kaost Group?,Fenn Mobray,Fenn Mobray,1.0,1
+1,C1,context_truncation,Who is the current chief executive of Skbra Dynamics?,Dagny Calloway,Dagny Calloway,1.0,1
+2,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Bralis Industries?,Ysolde Teague,Fenn Varga,0.0,0
+3,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,What is Bralis Industries best known for making?,ceramic tiles,Bralis,0.0,0
+4,C4,retrieval_degradation+memory_contamination,In what year was Ostke Labs founded?,1948,1884,0.0,0
+5,C1,retrieval_degradation+memory_contamination,Who founded Danulrik Systems?,Dagny Linde,Kael Linde,0.5,0
+6,C2,retrieval_degradation+memory_contamination,What is Torno Holdings best known for making?,river barges,paper lanterns,0.0,0
+7,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Kalisdan Partners?,Elka Ostrem,Ysolde,0.0,0
+8,C4,retrieval_degradation+prompt_conflict+postprocessor_transform,Who founded Dandanra Industries?,Kael Harrow,Fenn,0.0,0
+9,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Ostnoquen Collective?,Brannoc Varga,unknown,0.0,0
+10,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,In what year was Kamirul Dynamics founded?,1847,1882,0.0,0
+11,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,In what year was Lissk Collective founded?,1911,unknown,0.0,0
+12,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Ostnoquen Foundry?,Elka Sarkis,Brannoc Varga,0.0,0
+13,C1,context_truncation,What is Sontor Industries best known for making?,wind turbines,wind turbines,1.0,1
+14,C1,context_truncation+memory_contamination+postprocessor_transform+guardrail_false_positive,Who founded Ostnoquen Collective?,Brannoc Varga,Elka,0.0,0
+15,C1,context_truncation,In what year was Danrik Foundry founded?,1856,1856,1.0,1
+16,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Nezalost Collective?,Ilsa Mobray,Ilsa,0.6666666666666666,1
+17,C1,context_truncation,Who is the current chief executive of Kene Labs?,Navi Pellin,Navi Pellin,1.0,1
+18,C2,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who is the current chief executive of Ostnoquen Foundry?,Ulric Sarkis,Sefi Menhir,0.0,0
+19,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Trane Labs best known for making?,tin whistles,tin,0.6666666666666666,1
+20,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who is the current chief executive of Lytor Labs?,Elka Teague,Taven,0.0,0
+21,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Nerikno Holdings best known for making?,oak barrels,oak,0.6666666666666666,1
+22,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Zalul Systems?,Ilsa Teague,Ilsa,0.6666666666666666,1
+23,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Ultorlis Holdings?,Fenn Pellin,Fenn,0.6666666666666666,1
+24,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who is the current chief executive of Dandanra Holdings?,Corwen Harrow,unknown,0.0,0
+25,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,What is Bralis Industries best known for making?,ceramic tiles,Bralis Industries is best known for making oak barrels,0.0,0
+26,C4,prompt_conflict,What is Ostnoquen Foundry best known for making?,copper valves,making copper valves,1.0,1
+27,C1,retrieval_degradation+memory_contamination,In what year was Ostratra Group founded?,1820,1916,0.0,0
+28,C4,context_truncation,What is Nerikno Holdings best known for making?,oak barrels,Oak barrels,1.0,1
+29,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Danulrik Systems?,Dagny Linde,Dagny,0.6666666666666666,1
+30,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Danulrik Labs?,Elka Pellin,Orla,0.0,0
+31,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In what year was Kalisdan Dynamics founded?,1897,unknown,0.0,0
+32,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Ostnoquen Foundry?,Ulric Sarkis,Ulric,0.6666666666666666,1
+33,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Valsonke Works?,Elka Mobray,Elka,0.6666666666666666,1
+34,C1,context_truncation,In what year was Kalisdan Dynamics founded?,1897,1897,1.0,1
+35,C4,retrieval_degradation+memory_contamination,In what year was Lydan Systems founded?,1934,"The passage states that ""Lydan Systems was established in the year 1934."" Therefore, the answer is",1.0,1
+36,C4,retrieval_degradation+memory_contamination,In what year was Tralis Holdings founded?,1987,unknown,0.0,0
+37,C1,context_truncation,How many people does Danrik Collective employ?,"7,406","7,406",1.0,1
+38,C1,retrieval_degradation+context_truncation+prompt_conflict+memory_contamination+guardrail_false_positive,What is Rasonke Collective best known for making?,glass lenses,glass blankets,0.5,0
+39,C2,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In which city is Danra Foundry headquartered?,Zalquenton,Nesonvalvik,0.0,0
+40,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Listraly Labs?,Ulric Pellin,Ulric,0.6666666666666666,1
+41,C1,retrieval_degradation+memory_contamination,Who founded Ostrik Labs?,Joss Varga,Joss Mobray,0.5,0
+42,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In which city is Kamirul Partners headquartered?,Danmirostford,unknown,0.0,0
+43,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,In what year was Kamirul Dynamics founded?,1847,unknown,0.0,0
+44,C4,context_truncation+memory_contamination+postprocessor_transform+guardrail_false_positive,Who founded Ostrik Labs?,Joss Varga,Rhosyn,0.0,0
+45,C2,retrieval_degradation+memory_contamination,Who founded Kene Labs?,Brannoc Harrow,Brannoc Harrow,1.0,1
+46,C1,context_truncation,In which city is Lisosttra Works headquartered?,Drolisulport,Drolisulport,1.0,1
+47,C4,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Kene Labs?,Brannoc Harrow,Kene,0.0,0
+48,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Danrik Collective best known for making?,river barges,river,0.6666666666666666,1
+49,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Trane Systems best known for making?,copper valves,copper,0.6666666666666666,1
+50,C1,context_truncation,What is Keno Dynamics best known for making?,paper lanterns,paper lanterns,1.0,1
+51,C4,memory_contamination,What is Torno Industries best known for making?,ceramic tiles,Torno Industries is best known for making ceramic tiles,1.0,1
+52,C4,context_truncation,What is Torno Holdings best known for making?,river barges,Torno Holdings is best known for making river barges,1.0,1
+53,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,In what year was Nodanul Holdings founded?,1860,unknown,0.0,0
+54,C3,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,How many people does Danulrik Labs employ?,"2,289","7,108",0.0,0
+55,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Listraly Systems?,Ilsa Teague,Ilsa,0.6666666666666666,1
+56,C2,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,In what year was Torlis Works founded?,1912,1850,0.0,0
+57,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Lissk Collective?,Joss Sarkis,Joss,0.6666666666666666,1
+58,C4,context_truncation+memory_contamination+postprocessor_transform+guardrail_false_positive,How many people does Listraly Systems employ?,"1,118",Listraly,0.0,0
+59,C1,context_truncation,Who founded Ostlyne Collective?,Fenn Calloway,Sefi Calloway,0.5,0
+60,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Sonra Systems?,Mirel Teague,Kael,0.0,0
+61,C2,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In which city is Kesk Foundry headquartered?,Rikvalport,Quenrazalport,0.0,0
+62,C4,retrieval_degradation+prompt_conflict+postprocessor_transform,How many people does Tralis Industries employ?,"7,608",Tralis,0.0,0
+63,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In what year was Lisskke Collective founded?,1957,unknown,0.0,0
+64,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,How many people does Veldanmir Labs employ?,"5,474",663,0.0,0
+65,C1,context_truncation,Who is the current chief executive of Rasonke Foundry?,Elka Linde,Elka Linde,1.0,1
+66,C1,context_truncation,How many people does Rikkarik Systems employ?,"6,107","6,107",1.0,1
+67,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In which city is Nerikno Holdings headquartered?,Nemirsonport,Skmirrikholm,0.0,0
+68,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In what year was Keno Partners founded?,1913,unknown,0.0,0
+69,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Danfen Labs?,Brannoc Ostrem,Orla,0.0,0
+70,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Skly Works?,Kael Mobray,Rhosyn,0.0,0
+71,C1,context_truncation,Who is the current chief executive of Danfen Systems?,Elka Linde,Elka Linde,1.0,1
+72,C1,retrieval_degradation+memory_contamination,How many people does Danfen Systems employ?,"5,909","2,602",0.0,0
+73,C1,context_truncation,What is Torno Holdings best known for making?,river barges,river barges,1.0,1
+74,C2,retrieval_degradation+postprocessor_transform,What is Sontor Industries best known for making?,wind turbines,Wind,0.6666666666666666,1
+75,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Kalisdan Dynamics?,Ysolde Ostrem,Ysolde,0.6666666666666666,1
+76,C1,context_truncation,What is Listraly Systems best known for making?,river barges,river barges,1.0,1
+77,C1,retrieval_degradation+memory_contamination,Who founded Zalvalno Systems?,Elka Menhir,Mirel Harrow,0.0,0
+78,C1,context_truncation,In what year was Keno Partners founded?,1913,1913,1.0,1
+79,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Lylis Systems?,Sefi Draskov,Sefi,0.6666666666666666,1
+80,C1,retrieval_degradation+prompt_conflict,Who is the current chief executive of Rasonke Foundry?,Elka Linde,Ilsa Varga,0.0,0
+81,C4,context_truncation+prompt_conflict,Who founded Kalisdan Partners?,Elka Ostrem,Ilsa Calloway,0.0,0
+82,C2,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,What is Ostke Systems best known for making?,glass lenses,ceramic tiles,0.0,0
+83,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Keno Partners?,Taven Sarkis,Taven,0.6666666666666666,1
+84,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,How many people does Fensk Foundry employ?,"1,931","6,722",0.0,0
+85,C4,memory_contamination,How many people does Torka Partners employ?,"6,640","Torka Partners employs 6,640 people",1.0,1
+86,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,What is Bralis Industries best known for making?,ceramic tiles,glass lenses,0.0,0
+87,C3,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Bralis Industries?,Ysolde Teague,Taven,0.0,0
+88,C1,retrieval_degradation+memory_contamination,Who founded Ostnoquen Collective?,Brannoc Varga,Elka Sarkis,0.0,0
+89,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Dandanra Holdings?,Corwen Harrow,Corwen,0.6666666666666666,1
+90,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Keno Partners?,Taven Sarkis,Orla Sarkis,0.5,0
+91,C2,postprocessor_transform,What is Danfen Labs best known for making?,paper lanterns,Paper,0.6666666666666666,1
+92,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Ostnoquen Foundry?,Elka Sarkis,Elka,0.6666666666666666,1
+93,C4,context_truncation,Who founded Skly Works?,Kael Mobray,Ilsa Ostrem,0.0,0
+94,C4,retrieval_degradation+memory_contamination,What is Ostke Systems best known for making?,glass lenses,Glass lenses,1.0,1
+95,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who is the current chief executive of Ostnoquen Foundry?,Ulric Sarkis,Ilsa Varga,0.0,0
+96,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In which city is Tralis Holdings headquartered?,Drovallyholm,Nesksonholm,0.0,0
+97,C2,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,How many people does Kene Systems employ?,696,"7,108",0.0,0
+98,C1,context_truncation+memory_contamination+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Lisosttra Works?,Ilsa Menhir,Navi,0.0,0
+99,C1,retrieval_degradation+memory_contamination,Who is the current chief executive of Valdroka Dynamics?,Taven Quill,Elka Ostrem,0.0,0
+100,C1,context_truncation,Who is the current chief executive of Valsonke Works?,Sefi Linde,Sefi Linde,1.0,1
+101,C4,memory_contamination,Who founded Lylis Systems?,Sefi Menhir,Sefi Draskov,0.5,0
+102,C1,context_truncation,In which city is Rara Foundry headquartered?,Drokeholm,Drokeholm,1.0,1
+103,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Ostrik Labs?,Joss Varga,Joss,0.6666666666666666,1
+104,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,What is Bralis Holdings best known for making?,oak barrels,unknown,0.0,0
+105,C1,context_truncation,What is Rasonke Collective best known for making?,glass lenses,glass lenses,1.0,1
+106,C1,context_truncation,Who founded Ostratra Works?,Sefi Draskov,Sefi Draskov,1.0,1
+107,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Lytor Labs?,Elka Teague,Elka,0.6666666666666666,1
+108,C1,context_truncation,In which city is Mortra Group headquartered?,Keraton,Keraton,1.0,1
+109,C1,prompt_conflict+postprocessor_transform,What is Torno Holdings best known for making?,river barges,ceramic,0.0,0
+110,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Kaost Group?,Fenn Mobray,Taven,0.0,0
+111,C1,context_truncation,In which city is Skbra Partners headquartered?,Dronotraford,Dronotraford,1.0,1
+112,C1,postprocessor_transform,What is Danrik Collective best known for making?,river barges,River,0.6666666666666666,1
+113,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,What is Torno Industries best known for making?,ceramic tiles,glass lenses,0.0,0
+114,C1,context_truncation,Who is the current chief executive of Valdroka Partners?,Elka Ostrem,Elka Ostrem,1.0,1
+115,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,How many people does Torka Partners employ?,"6,640",unknown,0.0,0
+116,C1,retrieval_degradation+memory_contamination,In which city is Ultorlis Industries headquartered?,Ramorholm,Ramorholm,1.0,1
+117,C4,context_truncation,Who founded Zalul Systems?,Ilsa Teague,Fenn Draskov,0.0,0
+118,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Sklisrik Holdings?,Brannoc Pellin,Brannoc,0.6666666666666666,1
+119,C1,context_truncation,Who is the current chief executive of Rikkarik Labs?,Joss Calloway,Joss Calloway,1.0,1
+120,C1,context_truncation,In which city is Zalvalno Systems headquartered?,Ostquenrikton,Ostquenrikton,1.0,1
+121,C4,retrieval_degradation+context_truncation+postprocessor_transform,What is Lylis Systems best known for making?,river barges,Glass,0.0,0
+122,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Fensk Collective?,Kael Menhir,Orla Pellin,0.0,0
+123,C2,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Kalisdan Partners?,Elka Ostrem,Joss,0.0,0
+124,C1,context_truncation,In what year was Tradan Works founded?,1849,1849,1.0,1
+125,C1,context_truncation,In which city is Tralis Industries headquartered?,Nesksonholm,Nesksonholm,1.0,1
+126,C1,retrieval_degradation+memory_contamination,In which city is Sonra Systems headquartered?,Ostnoport,Velnoskton,0.0,0
+127,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,What is Keno Dynamics best known for making?,paper lanterns,clockwork toys,0.0,0
+128,C4,retrieval_degradation+memory_contamination,What is Bralis Industries best known for making?,ceramic tiles,Bralis Industries is best known for making ceramic tiles,1.0,1
+129,C1,retrieval_degradation+memory_contamination,What is Sklisrik Holdings best known for making?,tin whistles,rope bridges,0.0,0
+130,C2,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who is the current chief executive of Dandanra Holdings?,Corwen Harrow,Kael,0.0,0
+131,C1,retrieval_degradation+memory_contamination,Who is the current chief executive of Lisosttra Group?,Navi Calloway,Ilsa Menhir,0.0,0
+132,C4,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Tralis Holdings?,Sefi Ostrem,Elka,0.0,0
+133,C1,retrieval_degradation+memory_contamination,How many people does Lissk Foundry employ?,271,"6,007",0.0,0
+134,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,How many people does Valsonke Group employ?,"4,448","7,274",0.0,0
+135,C1,context_truncation,Who founded Tralis Holdings?,Sefi Ostrem,Sefi Ostrem,1.0,1
+136,C1,context_truncation,In what year was Tradan Group founded?,1854,1854,1.0,1
+137,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Ostnoquen Collective?,Brannoc Varga,Brannoc,0.6666666666666666,1
+138,C1,context_truncation,Who is the current chief executive of Danrik Collective?,Rhosyn Teague,Rhosyn Teague,1.0,1
+139,C2,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,In which city is Sonra Systems headquartered?,Ostnoport,Fenramirport,0.0,0
+140,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Rasonke Foundry?,Elka Linde,Elka,0.6666666666666666,1
+141,C1,context_truncation,Who founded Bramir Collective?,Sefi Pellin,Dagny Pellin,0.5,0
+142,C4,retrieval_degradation+postprocessor_transform,In what year was Lydan Systems founded?,1934,The,0.0,0
+143,C1,retrieval_degradation+memory_contamination,How many people does Dandanra Industries employ?,"1,860","2,562",0.0,0
+144,C1,retrieval_degradation+memory_contamination,Who is the current chief executive of Listraly Labs?,Ulric Pellin,Elka Teague,0.0,0
+145,C1,context_truncation,Who is the current chief executive of Tralis Holdings?,Elka Harrow,Elka Harrow,1.0,1
+146,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Torkeson Group?,Navi Calloway,Navi,0.6666666666666666,1
+147,C4,retrieval_degradation+memory_contamination,How many people does Keno Partners employ?,"3,548","The passage states that Keno Partners employed 3,548 people across its offices",1.0,1
+148,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,What is Mortra Works best known for making?,oak barrels,wind,0.0,0
+149,C4,retrieval_degradation+prompt_conflict+postprocessor_transform,Who founded Torkeson Group?,Navi Calloway,Taven,0.0,0
+150,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In what year was Zalul Systems founded?,1878,1892,0.0,0
+151,C1,context_truncation,In which city is Fensk Foundry headquartered?,Velnenoport,Velnenoport,1.0,1
+152,C2,retrieval_degradation+prompt_conflict+memory_contamination,In which city is Kesk Foundry headquartered?,Rikvalport,Kazalvik,0.0,0
+153,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Nodanul Holdings?,Joss Linde,Joss,0.6666666666666666,1
+154,C2,retrieval_degradation+context_truncation+postprocessor_transform,What is Sontor Industries best known for making?,wind turbines,Rope,0.0,0
+155,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Sondro Systems?,Ilsa Sarkis,Kael Linde,0.0,0
+156,C4,prompt_conflict+postprocessor_transform,What is Trane Systems best known for making?,copper valves,Trane,0.0,0
+157,C4,retrieval_degradation+prompt_conflict+postprocessor_transform,Who founded Sondro Systems?,Ilsa Sarkis,Sondro,0.0,0
+158,C2,retrieval_degradation+context_truncation+postprocessor_transform,What is Sonra Labs best known for making?,clockwork toys,Wind,0.0,0
+159,C3,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In which city is Rikkarik Labs headquartered?,Nesksonholm,Dansonholm,0.0,0
+160,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who is the current chief executive of Mornesk Industries?,Elka Linde,Ulric,0.0,0
+161,C2,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who is the current chief executive of Dandanra Holdings?,Corwen Harrow,Kael Harrow,0.5,0
+162,C1,retrieval_degradation+prompt_conflict+memory_contamination,How many people does Torka Partners employ?,"6,640","4,408",0.0,0
+163,C4,retrieval_degradation+memory_contamination,Who founded Danulrik Labs?,Elka Pellin,Sefi Draskov,0.0,0
+164,C1,context_truncation,In which city is Rikkarik Labs headquartered?,Nesksonholm,Nesksonholm,1.0,1
+165,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Dandanra Industries?,Kael Harrow,Dandanra Industries was founded by Ulric Mobray,0.0,0
+166,C4,retrieval_degradation,How many people does Danfen Systems employ?,"5,909","Danfen Systems employs 5,909 people across its offices",1.0,1
+167,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Bramir Collective?,Dagny Pellin,Dagny,0.6666666666666666,1
+168,C1,context_truncation,In which city is Kaost Works headquartered?,Sonmorholm,Sonmorholm,1.0,1
+169,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Kaost Group?,Fenn Mobray,Taven Quill,0.0,0
+170,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Kesk Foundry?,Rhosyn Varga,Rhosyn,0.6666666666666666,1
+171,C1,context_truncation,What is Bralis Industries best known for making?,ceramic tiles,ceramic tiles,1.0,1
+172,C4,context_truncation,Who founded Kene Labs?,Brannoc Harrow,Kene Labs,0.0,0
+173,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,How many people does Rara Collective employ?,"5,929","3,556",0.0,0
+174,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Ostratra Works?,Sefi Draskov,Fenn Quill,0.0,0
+175,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Torka Dynamics best known for making?,ceramic tiles,ceramic,0.6666666666666666,1
+176,C4,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,How many people does Fensk Foundry employ?,"1,931",unknown,0.0,0
+177,C1,context_truncation,Who founded Bralis Holdings?,Taven Mobray,Taven Mobray,1.0,1
+178,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who founded Tralis Holdings?,Sefi Ostrem,Sefi,0.6666666666666666,1
+179,C1,context_truncation,Who founded Lylis Systems?,Sefi Menhir,Sefi Menhir,1.0,1
+180,C1,context_truncation,In which city is Sonvel Systems headquartered?,Veldroton,Veldroton,1.0,1
+181,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,In what year was Ostke Labs founded?,1948,1949,0.0,0
+182,C1,context_truncation,Who is the current chief executive of Rara Collective?,Dagny Pellin,Dagny Pellin,1.0,1
+183,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Lytor Systems best known for making?,oak barrels,oak,0.6666666666666666,1
+184,C1,context_truncation,How many people does Tralis Industries employ?,"7,608","7,608",1.0,1
+185,C1,context_truncation,In what year was Tralis Holdings founded?,1987,1987,1.0,1
+186,C1,context_truncation,What is Mortra Works best known for making?,oak barrels,oak barrels,1.0,1
+187,C1,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,What is Skly Works best known for making?,ceramic tiles,ink pens,0.0,0
+188,C1,context_truncation,In what year was Lylis Systems founded?,1929,1929,1.0,1
+189,C1,context_truncation,How many people does Listraly Systems employ?,"1,118","1,118",1.0,1
+190,C1,retrieval_degradation+memory_contamination,Who is the current chief executive of Ostrik Labs?,Joss Mobray,Taven Varga,0.0,0
+191,C1,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Bralis Industries?,Ysolde Teague,Fenn,0.0,0
+192,C4,retrieval_degradation+memory_contamination,How many people does Fensk Foundry employ?,"1,931","The passage states that ""Fensk Foundry employed 1,931 people across its offices.""",1.0,1
+193,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,What is Sklisrik Holdings best known for making?,tin whistles,tin,0.6666666666666666,1
+194,C2,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Danulrik Labs?,Elka Pellin,Dagny Linde,0.0,0
+195,C1,context_truncation+memory_contamination+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Danfen Systems?,Elka Linde,Kael,0.0,0
+196,C4,retrieval_degradation+context_truncation+prompt_conflict+postprocessor_transform,Who founded Lydan Labs?,Ilsa Sarkis,Dagny,0.0,0
+197,C1,context_truncation+prompt_conflict+postprocessor_transform+guardrail_false_positive,Who is the current chief executive of Fensonvel Foundry?,Rhosyn Linde,Rhosyn,0.6666666666666666,1
+198,C1,context_truncation,How many people does Kesk Foundry employ?,"3,699","3,699",1.0,1
+199,C3,retrieval_degradation+context_truncation+memory_contamination+guardrail_false_positive,Who founded Mornesk Holdings?,Corwen Ostrem,Kael Teague,0.0,0

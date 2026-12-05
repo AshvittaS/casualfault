@@ -1,0 +1,178 @@
+{
+  "C1": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 5.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 37,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 6,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 5.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 24,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 5.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 7,
+      "success": true
+    },
+    "optimum_point_estimate": {
+      "cost": 3.0,
+      "repair": [
+        "context_truncation",
+        "postprocessor_transform",
+        "prompt_conflict"
+      ]
+    }
+  },
+  "C2": {
+    "exhaustive": {
+      "repaired": [
+        [
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 5.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 37,
+      "success": true
+    },
+    "fix_all": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "memory_contamination",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 10.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 1,
+      "success": true
+    },
+    "greedy_individual": {
+      "repaired": [
+        [
+          "retrieval_degradation",
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 8.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 6,
+      "success": true
+    },
+    "additive_model": {
+      "repaired": [
+        [
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 5.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 24,
+      "success": true
+    },
+    "interaction_aware": {
+      "repaired": [
+        [
+          "context_truncation",
+          "prompt_conflict",
+          "postprocessor_transform",
+          "guardrail_false_positive"
+        ]
+      ],
+      "cost": 5.0,
+      "mean": 1.0,
+      "lcb": 1.0,
+      "verifications": 7,
+      "success": true
+    },
+    "optimum_point_estimate": {
+      "cost": 3.0,
+      "repair": [
+        "context_truncation",
+        "postprocessor_transform",
+        "prompt_conflict"
+      ]
+    }
+  }
+}

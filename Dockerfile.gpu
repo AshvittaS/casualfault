@@ -1,0 +1,26 @@
+# CausalFault — CUDA image for the real-LLM experiments (Qwen2.5-0.5B / 1.5B, fits 4 GB VRAM).
+# Requires the NVIDIA Container Toolkit (Linux) or Docker Desktop with WSL2 GPU support (Windows).
+#
+#   docker build -f Dockerfile.gpu -t causalfault:gpu .
+#   docker run --rm --gpus all -v ./results:/app/results -v hf-cache:/hf-cache \
+#       causalfault:gpu python main.py rag
+FROM pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONIOENCODING=utf-8 \
+    PIP_NO_CACHE_DIR=1 \
+    MPLBACKEND=Agg \
+    HF_HOME=/hf-cache \
+    CAUSALFAULT_HOST=0.0.0.0
+
+WORKDIR /app
+COPY pyproject.toml README.md ./
+RUN mkdir causalfault && touch causalfault/__init__.py \
+ && pip install -e ".[dev,api,llm]"
+
+COPY . .
+RUN pip install --no-deps -e . && mkdir -p /app/results /hf-cache
+
+EXPOSE 8000
+CMD ["python", "-c", "import torch; print('CUDA available:', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')"]

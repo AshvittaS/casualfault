@@ -1,0 +1,113 @@
+{
+  "validation": {
+    "acyclic": true,
+    "missing_parents": 0,
+    "n_nodes": 11,
+    "n_causal_edges": 14,
+    "n_noncausal_edges": 0,
+    "sinks": [
+      "evaluator"
+    ],
+    "complete": true
+  },
+  "component_edges": [
+    {
+      "from": "configuration",
+      "to": "prompt",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "configuration",
+      "to": "llm",
+      "kind": "configuration",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "prompt",
+      "to": "llm",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "llm",
+      "to": "postprocessor",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "planner",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "input",
+      "to": "memory",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "planner",
+      "to": "lookup_tool",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "planner",
+      "to": "calculator_tool",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "memory",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "lookup_tool",
+      "to": "calculator_tool",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "lookup_tool",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "calculator_tool",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "postprocessor",
+      "to": "guardrail",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    },
+    {
+      "from": "guardrail",
+      "to": "evaluator",
+      "kind": "data",
+      "causal": true,
+      "count": 1
+    }
+  ]
+}

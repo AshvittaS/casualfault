@@ -1,0 +1,121 @@
+{
+  "validation": {
+    "acyclic": true,
+    "missing_parents": 0,
+    "n_nodes": 20,
+    "n_causal_edges": 28,
+    "n_noncausal_edges": 2,
+    "sinks": [
+      "evaluator",
+      "evaluator"
+    ],
+    "complete": true
+  },
+  "component_edges": [
+    {
+      "from": "configuration",
+      "to": "retriever",
+      "kind": "configuration",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "configuration",
+      "to": "context_builder",
+      "kind": "configuration",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "configuration",
+      "to": "prompt",
+      "kind": "configuration",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "configuration",
+      "to": "llm",
+      "kind": "configuration",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "retriever",
+      "to": "context_builder",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "context_builder",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "prompt",
+      "to": "llm",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "llm",
+      "to": "postprocessor",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "input",
+      "to": "retriever",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "input",
+      "to": "memory",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "input",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "input",
+      "to": "evaluator",
+      "kind": "temporal",
+      "causal": false,
+      "count": 2
+    },
+    {
+      "from": "memory",
+      "to": "prompt",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "postprocessor",
+      "to": "guardrail",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    },
+    {
+      "from": "guardrail",
+      "to": "evaluator",
+      "kind": "data",
+      "causal": true,
+      "count": 2
+    }
+  ]
+}

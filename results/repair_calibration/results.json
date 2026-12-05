@@ -1,0 +1,54 @@
+{
+  "rq3": {
+    "fix_all": {
+      "success": 1.0,
+      "truly_ok": 1.0,
+      "cost_ratio": 2.601380952380952,
+      "verifications": 1.0,
+      "unnecessary": 2.32,
+      "n_alternatives": 1.0
+    },
+    "greedy_individual": {
+      "success": 1.0,
+      "truly_ok": 1.0,
+      "cost_ratio": 1.5716349206349207,
+      "verifications": 4.52,
+      "unnecessary": 1.14,
+      "n_alternatives": 1.0
+    },
+    "additive_model": {
+      "success": 1.0,
+      "truly_ok": 1.0,
+      "cost_ratio": 1.047,
+      "verifications": 8.28,
+      "unnecessary": 0.22,
+      "n_alternatives": 1.72
+    },
+    "interaction_aware": {
+      "success": 1.0,
+      "truly_ok": 1.0,
+      "cost_ratio": 1.041,
+      "verifications": 3.74,
+      "unnecessary": 0.12,
+      "n_alternatives": 1.64
+    },
+    "exhaustive": {
+      "success": 1.0,
+      "truly_ok": 1.0,
+      "cost_ratio": 1.0335,
+      "verifications": 27.94,
+      "unnecessary": 0.26,
+      "n_alternatives": 1.66
+    }
+  },
+  "rq4": {
+    "n_decisions": 1000,
+    "coverage": 0.656,
+    "selective_risk": 0.007621951219512195,
+    "point_estimate_risk": 0.064,
+    "point_error_rate_on_abstained": 0.17151162790697674,
+    "abstain_rate_when_degraded": 0.8839779005524862,
+    "release_rate_when_degraded": 0.0,
+    "ece": 0.022964153502438776
+  }
+}
